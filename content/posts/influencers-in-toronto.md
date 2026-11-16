@@ -3,7 +3,7 @@ title: "Influencers in Toronto: How to Find, Vet and Hire Them"
 description: "How to find Toronto influencers, what nano and micro creators charge in CAD, how to check the audience is local, and the steps from brief to payment."
 target_query: "influencers in toronto"
 date: 2026-08-06
-modified: 2026-11-12
+modified: 2026-11-16
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -71,6 +71,7 @@ Once you have two or three creators you trust, the rest is a short list of decis
 2. **Write the brief.** One goal, the points that must be said, the disclosure, the deadline and the usage. Six lines is enough for a local post. [How to brief an influencer](https://sixthdegree.app/blog/how-to-brief-an-influencer/) has a real one for a Toronto coffee shop.
 3. **Put the deal in writing.** Fee, deliverables, dates, revisions, usage, and when the money moves. [Paying influencers in Canada](https://sixthdegree.app/blog/paying-influencers-canada-contracts-tax-basics/) covers the agreement, the invoice and the tax basics on both sides.
 4. **Set up measurement before the post goes up.** One tracked link or promo code per creator. Attribution can't be added afterwards. [Creator marketing KPIs](https://sixthdegree.app/blog/creator-marketing-kpis-what-to-track/) helps you pick the number, and [how to measure a campaign honestly](https://sixthdegree.app/blog/measure-influencer-campaign-without-fake-attribution/) explains what each number proves.
+5. **Keep the ones who worked.** After the first campaign, the creators who delivered on time and drew local comments are worth keeping on a schedule. [How to start an influencer ambassador program](https://sixthdegree.app/blog/influencer-ambassador-program-canada/) covers the terms for an ongoing arrangement.
 
 ## Where Sixth Degree fits
 

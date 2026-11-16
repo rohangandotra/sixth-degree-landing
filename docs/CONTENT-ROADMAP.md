@@ -252,6 +252,15 @@ sentence in its product-for-post paragraph; `modified` bumped to
   `paying-influencers-canada-contracts-tax-basics.md`,
   `ad-rights-rider-ugc-usage-rights.md`, and the Creator Agreement legal
   page.
+- `influencer-ambassador-program-canada.md` (2026-11-16, Aaryan) - when a
+  small brand should move from one-off creator posts to an ongoing
+  ambassador program: picking from the first campaign's creators (four
+  questions), size and cadence (two to four creators, one post a month,
+  three-month terms), the written terms (deliverables, exit, fee, narrow
+  exclusivity, usage rights, disclosure every time), why a program crosses
+  the $500 T4A line when a single post does not, and the renewal review.
+  GSC-driven: "influencer programs canada" was the only non-brand query in
+  two straight windows. Both brand pillars got reciprocal links.
 
 ## Next, in priority order (updated 2026-09-28)
 

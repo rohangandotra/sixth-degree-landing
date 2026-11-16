@@ -1168,3 +1168,37 @@ section linking the six newer spokes it never linked, a sharper title and
 description. Swept "opening Fall 2026" out of every post (it goes false in
 five weeks) for "onboarding our first campaigns by invite", matching the
 homepage FAQ.
+
+## 2026-11-16 (window: 2026-10-17 to 2026-11-14)
+
+Totals: 89 impressions, 11 clicks, average position 8.3. Queries: "sixth degree"
+22 / 1 / 7.3 (was 20 / 1 / 7.5); "6th degree" 3 / 1 / 13.7; "6 degree" 2 / 0 / 5;
+"influencer programs canada" 1 / 0 / 95 on `/blog/` (second entry in a row,
+and now the subject of a new post); other brand variants. No (a), (b) or (c)
+target phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 71 / 9 / 7.2; `/blog/` 15 / 1 / 12.4;
+`influencers-in-toronto/` 8 / 0 / 8.2 (was 10.9: first movement since the
+11-12 expansion, which is still unmerged in PR #24, so this is not from that);
+`paying-influencers-canada-contracts-tax-basics/` 5 / 0 / 9;
+`ad-rights-rider-ugc-usage-rights/` 4 / 0 / 7.2; `micro-vs-nano-creators/` 4 / 0 / 10;
+`toronto-creator-rates/` 4 / 0 / 6.8; `engagement-rate-explained/` 3 / 0 / 7;
+`find-micro-influencers-ugc-toronto/` 1 / 1 / 8; `measure-influencer-campaign...` 1 / 0 / 8;
+`seeding-vs-paid...` 1 / 0 / 1. App: `/terms` 6, legal pages 3 each, `/login` 2.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-10-11),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical both the apex URL.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app
+`/blog` and `/blog/<slug>/` 308 to the apex blog (the slashed form takes two
+hops: app strips the slash, then redirects); live sitemap 18 URLs, equal to
+main; every live page has exactly one self canonical and all JSON-LD parses.
+App robots/sitemap unchanged (4 legal pages). Drift unchanged: live homepage
+meta description 180 characters (fix in PR #28, unmerged) and 6
+`app.sixthdegree.app/login` links on the homepage (founder's redesign).
+
+Content decision: new spoke `influencer-ambassador-program-canada` (target
+"influencer program canada"), the only non-brand query with impressions two
+runs running and a topic no post covered: moving from one-off posts to an
+ongoing program. Reciprocal links added from both brand pillars.

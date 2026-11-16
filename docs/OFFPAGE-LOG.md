@@ -244,3 +244,11 @@ each one before sending.
 - **Influence Weekly** (influenceweekly.beehiiv.com) - weekly influencer-marketing roundup that has covered Canadian campaigns. News tip once the first managed campaign wraps.
 - **StartupA.ge** (startupa.ge/startups/country/canada) - free startup profile, listed under Canada automatically.
 - **Made in CA** (madeinca.ca) - Canadian business and data site with a contributor page; pitch an expert quote on what Toronto creators charge.
+
+## Suggested 2026-11-16
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **CanadianSME Small Business Podcast** (smbpodcast.ca, guest process at docs.canadiansme.ca) - active 2026 show for Canadian owners; guest interest goes through its contact form. Pitch: what small brands get wrong on a first creator campaign.
+- **TechToronto newsletter company profile form** (Google Form linked from techtoronto.org) - the concrete submission route behind the TechTO lead from 2026-09-14, which had no form at the time. Inclusion not guaranteed.
+- **Black Canadian Creators (BCANC)** (reletter.com/publications/black-canadian-creators-bcanc) - Toronto-hosted podcast, community and newsletter for Canadian creators. Creator-side reach for verification sign-ups; no submission route confirmed.

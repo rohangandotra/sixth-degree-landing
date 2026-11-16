@@ -3,7 +3,7 @@ title: "How to Do Influencer Marketing: A Small Business Guide"
 description: "A step-by-step guide to running your first influencer marketing campaign: setting a goal, sizing creators, writing a brief, and paying safely."
 target_query: "how to do influencer marketing"
 date: 2026-08-10
-modified: 2026-09-24
+modified: 2026-11-16
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -69,7 +69,7 @@ Be honest about what each source tells you, too. A creator's own screenshot of t
 
 **Paying based on trust alone.** This isn't a comment on creators as a group. It's a comment on unstructured payment, which fails in both directions, at real financial cost, often enough that it's worth building a habit around escrow or a written agreement instead of hoping this time is fine.
 
-**Treating one post as the whole strategy.** A single post from a single creator is a data point, not a campaign. The businesses that get real value run several smaller collaborations, see what actually moves people, and put more budget behind the creators who worked.
+**Treating one post as the whole strategy.** A single post from a single creator is a data point, not a campaign. The businesses that get real value run several smaller collaborations, see what actually moves people, and put more budget behind the creators who worked. When a few of them keep working, [an ambassador program](https://sixthdegree.app/blog/influencer-ambassador-program-canada/) turns those one-offs into a schedule.
 
 ## Where Sixth Degree fits
 
