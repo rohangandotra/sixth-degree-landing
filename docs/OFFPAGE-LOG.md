@@ -252,3 +252,11 @@ Found by web search; pages were not opened, so check each one before sending.
 - **CanadianSME Small Business Podcast** (smbpodcast.ca, guest process at docs.canadiansme.ca) - active 2026 show for Canadian owners; guest interest goes through its contact form. Pitch: what small brands get wrong on a first creator campaign.
 - **TechToronto newsletter company profile form** (Google Form linked from techtoronto.org) - the concrete submission route behind the TechTO lead from 2026-09-14, which had no form at the time. Inclusion not guaranteed.
 - **Black Canadian Creators (BCANC)** (reletter.com/publications/black-canadian-creators-bcanc) - Toronto-hosted podcast, community and newsletter for Canadian creators. Creator-side reach for verification sign-ups; no submission route confirmed.
+
+## Suggested 2026-11-19
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Tech Help Canada business directory** (directory.techhelp.ca) - free Canadian directory browsable by province, city and industry; accepts listing requests.
+- **CanadaOne** (canadaone.com) - long-running Canadian small business resource with a business directory and article library; list the company and offer the Toronto rates or restaurant guide as a resource.
+- **Toronto Life "Submit a Tip"** (torontolife.com) - food desk covers the restaurant scene heavily. Hold until the first managed campaign wraps, then pitch a real local story, not the startup.

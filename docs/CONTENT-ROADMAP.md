@@ -314,3 +314,15 @@ methods.
   CTR. Paying-influencers and brief posts got links back to the pillar.
 - Every post's "opening Fall 2026" became "onboarding our first campaigns by
   invite". Do not put a launch date back in post copy unless the founders set one.
+
+## 2026-11-19 update
+
+- New spoke `toronto-food-influencers-restaurants.md` (Rohan, target "toronto
+  food influencers"): hosted meal vs paid post (valuing the comp honestly),
+  neighbourhood accounts over list accounts, running the visit, a five-line
+  restaurant brief with disclosure on comped meals, Winterlicious/Summerlicious
+  and patio timing, three ways to track covers, a $700 worked example on the
+  rate post's ranges. Links in from the Toronto pillar and the find-creators post.
+- Vertical spokes are a new seam: if this one earns impressions, the next
+  candidates are Toronto beauty/salon and fitness studio versions. Don't write
+  them until GSC shows the food one getting matched.

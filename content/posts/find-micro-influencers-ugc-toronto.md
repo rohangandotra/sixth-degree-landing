@@ -3,7 +3,7 @@ title: "How to find micro influencers and UGC creators in Toronto"
 description: "Where Toronto brands find micro influencers and UGC creators, how to vet an account before you DM it, and how to write an opener that gets a reply."
 target_query: "find micro influencers toronto"
 date: 2026-08-04
-modified: 2026-08-13
+modified: 2026-11-19
 author: "Aaryan Juneja, co-founder of Sixth Degree"
 ---
 
@@ -17,7 +17,7 @@ An **influencer creator** posts to their own audience: you're paying for their r
 
 **Location tags, not just hashtags.** Instagram and TikTok both let you search a place, not just a word. Search "Toronto," then narrow to your neighbourhood: "Leslieville," "Roncesvalles," "The Junction." Posts tagged with a specific place are disproportionately made by people who actually live and shoot there, which is exactly the audience overlap you want for a local business.
 
-**Hashtag combinations that filter for local.** A bare niche hashtag like #foodie or #ootd returns the entire English-speaking internet. Pair it with a city marker (#torontofoodie, #torontofashion, #the6ix, #tdot) and the pool shrinks to people actively identifying as local. Neighbourhood hashtags work the same way and filter harder: #queenwest, #leslieville, #junctiontoronto.
+**Hashtag combinations that filter for local.** A bare niche hashtag like #foodie or #ootd returns the entire English-speaking internet. Pair it with a city marker (#torontofoodie, #torontofashion, #the6ix, #tdot) and the pool shrinks to people actively identifying as local. Neighbourhood hashtags work the same way and filter harder: #queenwest, #leslieville, #junctiontoronto. If you run a restaurant or café, [Toronto food influencers: a hiring guide for restaurants](https://sixthdegree.app/blog/toronto-food-influencers-restaurants/) covers the food-specific version, including hosted meals and how to track covers.
 
 **Follow the tags on businesses like yours.** Find two or three Toronto businesses in your category, or nearby non-competing ones, and check who they've tagged in their own posts, and who's tagging them. Someone already making content about a similar business, unprompted, has told you two things at once: they're active in your category, and they'll likely say yes to a paid version of what they're already doing for free.
 

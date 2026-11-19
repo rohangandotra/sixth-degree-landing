@@ -3,7 +3,7 @@ title: "Influencers in Toronto: How to Find, Vet and Hire Them"
 description: "How to find Toronto influencers, what nano and micro creators charge in CAD, how to check the audience is local, and the steps from brief to payment."
 target_query: "influencers in toronto"
 date: 2026-08-06
-modified: 2026-11-16
+modified: 2026-11-19
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -61,7 +61,7 @@ Toronto is a set of neighbourhoods, not one market. A Leslieville creator whose 
 
 Disclosure follows Canadian rules. The Competition Bureau treats an undisclosed paid post as misleading advertising, and Ad Standards Canada's influencer guidelines expect the disclosure up front, not buried after the hashtags. Put it in the brief so nobody has to fix it after the post is live.
 
-Plan around the city's calendar. Patio season, TIFF in September and the December markets are when local content lands best. Brief early: a patio post that goes up in March shows a patio nobody is sitting on.
+Plan around the city's calendar. Patio season, TIFF in September and the December markets are when local content lands best. Brief early: a patio post that goes up in March shows a patio nobody is sitting on. Restaurants and cafés have their own version of all this, from hosted meals to Winterlicious timing: see [Toronto food influencers: a hiring guide for restaurants](https://sixthdegree.app/blog/toronto-food-influencers-restaurants/).
 
 ## From shortlist to posted: the hiring steps
 

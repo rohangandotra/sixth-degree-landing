@@ -1202,3 +1202,37 @@ Content decision: new spoke `influencer-ambassador-program-canada` (target
 "influencer program canada"), the only non-brand query with impressions two
 runs running and a topic no post covered: moving from one-off posts to an
 ongoing program. Reciprocal links added from both brand pillars.
+
+## 2026-11-19 (window: 2026-10-21 to 2026-11-17)
+
+Totals: 83 impressions, 7 clicks, average position 8.6 (was 89 / 11 / 8.3).
+Queries: "sixth degree" 21 / 0 / 7.4 (was 22 / 1 / 7.3); "6th degree" 4 / 1 / 15.2;
+"6 degree" 2 / 0 / 5; "influencer programs canada" 1 / 0 / 95 (third window running);
+other brand variants. No (a), (b) or (c) target phrase has impressions; rows stay
+at zero and visible.
+
+Pages (impressions / clicks / position): `/` 66 / 6 / 7.6; `/blog/` 15 / 0 / 11.5;
+`influencers-in-toronto/` 9 / 0 / 7.8 (was 8.2, 10.9 before that); `ad-rights-rider-ugc-usage-rights/`
+6 / 0 / 7.7; `engagement-rate-explained/` 6 / 0 / 6.5; `micro-vs-nano-creators/` 6 / 0 / 9.5;
+`seeding-vs-paid...` 5 / 0 / 6.4; `paying-influencers...` 4 / 0 / 8.8; `toronto-creator-rates/`
+4 / 0 / 6.8; `find-micro-influencers-ugc-toronto/` 1 / 1 / 8. Homepage `#faq`, `#how`,
+`#who` 2 each. App: `/terms` 8, `/privacy`, `/creator-agreement`, `/ad-rights-rider` 6 each, `/login` 2.
+"sixth degree" got zero clicks at position 7.4: the 180-character homepage
+description (PR #28) is still live.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-11-18),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical the apex. (The three newer posts are
+still unmerged in PR #24, so they are not live and cannot be inspected.)
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses. App
+robots/sitemap unchanged. Drift unchanged: homepage description 180 characters and
+6 `app.sixthdegree.app/login` links on the homepage.
+
+Content decision: new spoke `toronto-food-influencers-restaurants` (target
+"toronto food influencers"). Food is the biggest Toronto creator category and
+restaurants are the most common small local buyer; no post covered the
+restaurant-specific parts (hosted meal vs fee, running the visit, tracking covers
+with no checkout link). Toronto pillar and find-creators post link to it.
