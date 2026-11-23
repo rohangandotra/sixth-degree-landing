@@ -326,3 +326,16 @@ methods.
 - Vertical spokes are a new seam: if this one earns impressions, the next
   candidates are Toronto beauty/salon and fitness studio versions. Don't write
   them until GSC shows the food one getting matched.
+
+## 2026-11-23 update
+
+- `how-to-do-influencer-marketing.md` expanded (the run's piece, not a new
+  post): a "How to start influencer marketing: a first campaign in four weeks"
+  section (readiness check, week-by-week order, shortlist six and sign two or
+  three, wait two weeks before judging, one decision per creator afterwards).
+  Description rewritten to carry "how to start". GSC-driven: "how to start
+  influencer marketing" is the first educational query to earn impressions and
+  it lands on this page. Do not write a separate "how to start" post; it would
+  compete with the pillar.
+- PR #24 now holds three unpublished posts and two pillar expansions. Until it
+  merges, prefer improving live pages over adding a fourth unpublished post.

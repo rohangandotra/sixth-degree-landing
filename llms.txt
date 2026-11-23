@@ -31,7 +31,8 @@ Key URLs:
 - Blog index: https://sixthdegree.app/blog/
 - https://sixthdegree.app/blog/how-to-do-influencer-marketing/ : a step-by-step
   small business guide to running a first influencer marketing campaign, from
-  setting a goal through paying safely
+  setting a goal through paying safely, with a four-week plan for starting
+  from zero
 - https://sixthdegree.app/blog/how-to-do-creator-marketing-ugc/ : how creator
   marketing and UGC differ from influencer marketing, and how to hire, brief,
   and license content-only creators

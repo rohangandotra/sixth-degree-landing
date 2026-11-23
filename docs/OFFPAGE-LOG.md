@@ -260,3 +260,11 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Tech Help Canada business directory** (directory.techhelp.ca) - free Canadian directory browsable by province, city and industry; accepts listing requests.
 - **CanadaOne** (canadaone.com) - long-running Canadian small business resource with a business directory and article library; list the company and offer the Toronto rates or restaurant guide as a resource.
 - **Toronto Life "Submit a Tip"** (torontolife.com) - food desk covers the restaurant scene heavily. Hold until the first managed campaign wraps, then pitch a real local story, not the startup.
+
+## Suggested 2026-11-23
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Small Business BC contributor program** (smallbusinessbc.ca/article/want-write-small-business-bc) - takes articles from Canadian residents through a pitch form; contributors get a bio page with a site link. Pitch the four-week first campaign plan as a how-to.
+- **Startups In Canada (SinC)** (listed on producthunt.com/posts/startups-in-canada) - free national startup directory with self-serve listings.
+- **Marketing News Canada podcast** - national marketing show that has run influencer marketing episodes. No public guest form found; a direct note to the show.

@@ -1236,3 +1236,43 @@ Content decision: new spoke `toronto-food-influencers-restaurants` (target
 restaurants are the most common small local buyer; no post covered the
 restaurant-specific parts (hosted meal vs fee, running the visit, tracking covers
 with no checkout link). Toronto pillar and find-creators post link to it.
+
+## 2026-11-23 (window: 2026-10-25 to 2026-11-21)
+
+Totals: 85 impressions, 10 clicks, average position 7.5 (was 83 / 7 / 8.6).
+Queries: "sixth degree" 20 / 0 / 7.5 (was 21 / 0 / 7.4); "6th degree" 4 / 1 / 15.2;
+"6 degree" 2 / 0 / 5; **"how to start influencer marketing" 2 / 0 / 1 on
+`how-to-do-influencer-marketing/`** (new: the first educational, bucket (c)
+adjacent query to show at all); other brand variants. "influencer programs
+canada" dropped out after three windows. No exact (a), (b) or (c) target
+phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 62 / 10 / 7.3; `/blog/` 8 / 0 / 5.4
+(was 15 / 0 / 11.5); `ad-rights-rider-ugc-usage-rights/` 7 / 0 / 7.9;
+`paying-influencers...` 7 / 0 / 9.1; `seeding-vs-paid...` 6 / 0 / 5.5;
+`influencers-in-toronto/` 4 / 0 / 8 (was 9 / 0 / 7.8); `how-to-do-influencer-marketing/`
+3 / 0 / 13.3 (back in the table); `engagement-rate-explained/` 3 / 0 / 6;
+`micro-vs-nano-creators/` 3 / 0 / 9; `toronto-creator-rates/` 1 / 0 / 9;
+`measure-influencer-campaign...` 1 / 0 / 8. Homepage `#faq`, `#how`, `#who` 2 each.
+App: `/terms` 5, `/privacy`, `/creator-agreement`, `/ad-rights-rider` 3 each, `/login` 2.
+Five of the ten clicks came on one day (2026-11-21), all on the homepage and
+none attributed to a visible query. "sixth degree" itself got zero clicks for
+a second window; the 180-character homepage description (PR #28) is still live.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-11-18),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical the apex. The three newer posts are
+unmerged in PR #24 and cannot be inspected.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses. App
+robots/sitemap unchanged (4 legal pages). Drift unchanged: homepage description
+180 characters and 6 `app.sixthdegree.app/login` links on the homepage.
+
+Content decision: expanded pillar 2 instead of a new post. The one new query is
+"how to start influencer marketing", it already lands on the pillar, and the
+pillar had no starting sequence (it is a decision guide that links out). Added
+"How to start influencer marketing: a first campaign in four weeks" and put
+"how to start" in the description. A separate "how to start" post would have
+competed with the pillar for the same query.

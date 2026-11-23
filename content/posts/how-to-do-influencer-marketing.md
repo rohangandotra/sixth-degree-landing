@@ -1,9 +1,9 @@
 ---
 title: "How to Do Influencer Marketing: A Small Business Guide"
-description: "A step-by-step guide to running your first influencer marketing campaign: setting a goal, sizing creators, writing a brief, and paying safely."
+description: "How to start influencer marketing as a small business: set a goal and budget, pick creators, brief them, pay safely. With a four-week first campaign plan."
 target_query: "how to do influencer marketing"
 date: 2026-08-10
-modified: 2026-11-16
+modified: 2026-11-23
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -60,6 +60,22 @@ That's the "how" of getting paid safely. There's also a "what": a flat fee and a
 Likes and views feel like results and prove almost nothing about whether the campaign paid for itself. Before the campaign starts, decide what you'll actually check afterward: a unique promo code per creator, a tracked link, or a simple "how did you hear about us" question at checkout. Any one of these gives you a real number. None of them require guessing. Which one to pick depends on the goal you set in step one; [Creator marketing KPIs: what to track beyond likes](https://sixthdegree.app/blog/creator-marketing-kpis-what-to-track/) maps each goal to the KPI that actually matches it. For the full breakdown of what each kind of number actually proves, and what it doesn't, see [How to measure an influencer campaign honestly](https://sixthdegree.app/blog/measure-influencer-campaign-without-fake-attribution/).
 
 Be honest about what each source tells you, too. A creator's own screenshot of their reach is useful context, not proof of a sale. A code redeemed at your register is proof of a sale. Keep those two categories separate in your head, and you'll make better decisions about which creators to rebook.
+
+## How to start influencer marketing: a first campaign in four weeks
+
+Everything above is the full plan. If you have never paid a creator and want to know what to do on Monday, this is the order we would do it in. It fits in a month, and it is built to teach you something even if the sales don't show up.
+
+**Before week one: check you're ready.** Two things have to be true. Your product has to hold up when a stranger tries it, because a creator's post sends you people with no patience for a bad first visit. And you need somewhere to send them: a booking page, a product page, or a front door with regular hours. If either is shaky, fix that first. A campaign won't fix it for you.
+
+**Week one: goal, budget, tracking.** Pick the one goal from the top of this guide. Set a total you can lose without it hurting. The smaller worked budget in our [Toronto rate guide](https://sixthdegree.app/blog/toronto-creator-rates/) is $600 spread across several nano creators, and that is a fair floor for a paid test. Then set up the proof before anyone posts: one promo code or one tracked link per creator. Tracking added after a post goes live measures nothing.
+
+**Week two: shortlist six, message four.** Some of the people you message won't reply and some won't fit, so start with more names than you need. Aim to sign two or three. One creator gives you one result and no way to tell whether it came from the creator or the offer. Two or three give you a comparison, and the comparison is what a first campaign is really buying.
+
+**Week three: brief, agree, pay.** Send the short brief. Settle the fee and the usage rights in writing, in the same thread. Agree on a posting window of a few days instead of one exact hour, since creators plan their own feeds.
+
+**Week four: posts go live, then wait.** Check that each post carries its disclosure and its code or link. Then leave it alone for two weeks. A post about a restaurant gets saved on a Tuesday and acted on three Saturdays later. Judging on day two means judging on a fraction of the result.
+
+**After: one decision per creator.** Line the creators up by cost per result on the goal you picked. Rebook the best one with a slightly bigger ask. Drop the worst. For anyone in the middle, change a single thing, usually the offer, and test again. The second round is where the channel starts to pay, because by then you are spending on evidence instead of a guess.
 
 ## The mistakes that eat a first campaign's budget
 
