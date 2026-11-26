@@ -268,3 +268,11 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Small Business BC contributor program** (smallbusinessbc.ca/article/want-write-small-business-bc) - takes articles from Canadian residents through a pitch form; contributors get a bio page with a site link. Pitch the four-week first campaign plan as a how-to.
 - **Startups In Canada (SinC)** (listed on producthunt.com/posts/startups-in-canada) - free national startup directory with self-serve listings.
 - **Marketing News Canada podcast** - national marketing show that has run influencer marketing episodes. No public guest form found; a direct note to the show.
+
+## Suggested 2026-11-26
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Webnames.ca blog, Write for Us** (blog.webnames.ca) - Canadian registrar's blog taking guest posts that help Canadian small businesses succeed online. Pitch the usage-rights explainer as a small-business how-to.
+- **TechWyse, Write for Us** (techwyse.com/write-for-us) - Toronto internet marketing agency with published guest post guidelines and an editorial contact. Pitch a Toronto piece on pricing a first creator campaign.
+- **That Digital Take with Torri Webster** (omny.fm/shows/that-digital-take-with-torri-webster) - Toronto-hosted podcast with creator-economy guests. No guest form found; a direct note to the host.

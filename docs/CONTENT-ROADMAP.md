@@ -339,3 +339,15 @@ methods.
   compete with the pillar.
 - PR #24 now holds three unpublished posts and two pillar expansions. Until it
   merges, prefer improving live pages over adding a fourth unpublished post.
+
+## 2026-11-26 update
+
+- `ad-rights-rider-ugc-usage-rights.md` expanded (the run's piece, not a new
+  post): sections on brand ads versus partnership ads (Spark Ads, whitelisting),
+  when the licence window starts and stops (dated example, the 1.1 rider's
+  start rule), and pricing extensions up front (worked $300 Reel example, the
+  rider's extension clause). Title now leads with "Influencer Usage Rights".
+  The "questions worth asking" section was cut to stay near 1,500 words.
+  GSC-driven: top blog page by impressions, zero clicks, and it predated the
+  1.1 rider. If the app's rider changes again, update this post in the same week.
+- PR #24 now holds three unpublished posts and three expansions of live pages.

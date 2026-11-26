@@ -1276,3 +1276,51 @@ pillar had no starting sequence (it is a decision guide that links out). Added
 "How to start influencer marketing: a first campaign in four weeks" and put
 "how to start" in the description. A separate "how to start" post would have
 competed with the pillar for the same query.
+
+## 2026-11-26 (window: 2026-10-27 to 2026-11-24)
+
+Totals: 89 impressions, 11 clicks, average position 6.8 (was 85 / 10 / 7.5).
+Queries: "sixth degree" 19 / 0 / 7.2 (was 20 / 0 / 7.5); "6th degree" 4 / 1 / 15.3;
+**"how to start influencer marketing" 3 / 0 / 2.7** on `how-to-do-influencer-marketing/`
+(was 2 / 0 / 1; second window running); "how to become an influencer marketer"
+1 / 0 / 15 on the same page (new, career intent, not ours to chase); "6 degree"
+2 / 0 / 5; other brand variants. No exact (a), (b) or (c) target phrase has
+impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 61 / 11 / 6.1 (was 62 / 10 / 7.3);
+`ad-rights-rider-ugc-usage-rights/` 9 / 0 / 8.3 (was 7 / 0 / 7.9; now the
+top blog page by impressions, three windows of growth: 6, 7, 9); `/blog/` 8 / 0 / 5;
+`paying-influencers...` 7 / 0 / 9.1; `seeding-vs-paid...` 7 / 0 / 4.9;
+`how-to-do-influencer-marketing/` 5 / 0 / 12.2 (was 3); `influencers-in-toronto/`
+4 / 0 / 8; `engagement-rate-explained/` 3 / 0 / 6; `micro-vs-nano-creators/` 3 / 0 / 9;
+`toronto-creator-rates/` 1 / 0 / 9; `measure-influencer-campaign...` 1 / 0 / 8.
+Homepage `#faq`, `#how`, `#who` 1 each. App: `/terms` 5, `/privacy`,
+`/creator-agreement`, `/ad-rights-rider` 3 each, `/login` 1. "sixth degree" got
+zero clicks for a third window; the 180-character homepage description (PR #28)
+is still live. No cannibalization: every non-brand query lands on one page.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-11-18),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical the apex. The two older posts have not
+been recrawled in two months. The three newer posts are unmerged in PR #24 and
+cannot be inspected.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses.
+Drift unchanged on the landing site: homepage description 180 characters (fix
+waiting in PR #28) and 6 `app.sixthdegree.app/login` links on the homepage (from
+the 2026-10-19 redesign; left alone, founder call). New drift found in the app:
+`app/sitemap.ts` lastmod dates were older than the four legal pages' own "Last
+updated" lines (the rider said 2026-07-08, the page says 2026-09-20). Fixed on
+the app repo's `claude/seo-weekly-review` branch.
+
+Content decision: expanded `ad-rights-rider-ugc-usage-rights.md` instead of a new
+post. It is the top blog page by impressions with zero clicks, and it described
+the 1.0 rider: nothing on the start rule or extensions that 1.1 added in
+September. Added three sections (brand ads versus partnership ads, when the
+window starts and stops with a dated example, pricing extensions with a worked
+example), cut the "questions worth asking" section they replace, and led the
+title with "influencer usage rights", the phrase people search, keeping "ad
+rights rider" in it. PR #24 still holds three unpublished posts, so a fourth
+unpublished post would have added nothing live.
