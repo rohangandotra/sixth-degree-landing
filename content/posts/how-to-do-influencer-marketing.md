@@ -29,7 +29,7 @@ Work backward from what you can spend, not forward from an account you like. A s
 
 The broad tiers worth knowing: **nano creators** (roughly 1,000 to 10,000 followers) and **micro creators** (roughly 10,000 to 100,000) are where most small business budgets land well. Larger accounts charge for reach that often extends far outside the city or niche you're actually selling to. If you want the fuller breakdown of which tier fits which goal, with a worked example, see [Micro vs nano creators: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) The logic in that post holds for any city, not just Toronto.
 
-If you're specifically budgeting in Canadian dollars for a Toronto campaign, [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current rate table and two worked budgets, from $600 to $2,500.
+If you're specifically budgeting in Canadian dollars for a Toronto campaign, [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current rate table and two worked budgets, from $600 to $2,500.
 
 ## Find creators who fit, not just ones who look right
 

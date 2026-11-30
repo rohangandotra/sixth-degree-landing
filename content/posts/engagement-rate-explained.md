@@ -52,7 +52,7 @@ A high rate on its own doesn't tell you whether the audience is real or whether 
 
 **Read the comments, not just the count.** Thirty comments that are one-word emoji reactions from accounts with no photo and no bio are a different signal than ten comments that reference specifics: a street name, a past order, a plan to visit this weekend. Count matters less than content.
 
-**Check where the audience is, not just how big it is.** [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) covers what these tiers actually cost once you've picked one; the pricing only makes sense once you've confirmed the audience you're paying for is in the city you're trying to reach. An account can have a healthy engagement rate and a geographically useless audience at the same time.
+**Check where the audience is, not just how big it is.** [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) covers what these tiers actually cost once you've picked one; the pricing only makes sense once you've confirmed the audience you're paying for is in the city you're trying to reach. An account can have a healthy engagement rate and a geographically useless audience at the same time.
 
 **Watch for a rate that's suspiciously smooth.** A real audience is noisy. Some posts do better, some worse, tied to time of day, topic, and plain luck. An account where every single post lands within a point of the same percentage, post after post, is a pattern worth asking about directly. It doesn't prove anything on its own, but it's a reason to look closer before you book.
 

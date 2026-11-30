@@ -1324,3 +1324,58 @@ example), cut the "questions worth asking" section they replace, and led the
 title with "influencer usage rights", the phrase people search, keeping "ad
 rights rider" in it. PR #24 still holds three unpublished posts, so a fourth
 unpublished post would have added nothing live.
+
+## 2026-11-30 (window: 2026-10-30 to 2026-11-27)
+
+Totals: 107 impressions, 9 clicks, average position 7.8 (was 89 / 11 / 6.8).
+First window over 100 impressions; the gain is blog pages, not the homepage.
+Queries: "sixth degree" 21 / 0 / 7.3 (was 19 / 0 / 7.2); **"how to start
+influencer marketing" 6 / 0 / 2.5** on `how-to-do-influencer-marketing/` (was
+3 / 0 / 2.7; third window running: 2, 3, 6); "influencer marketing tips for
+college students" 1 / 0 / 1 on the same page (new, not ours to chase); "how to
+become an influencer marketer" 1 / 0 / 15; "6th degree" 4 / 0 / 18.8;
+"6 degree" 4 / 0 / 17.5; other brand variants. No exact (a), (b) or (c) target
+phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 69 / 9 / 7.5 (was 61 / 11 / 6.1);
+`ad-rights-rider-ugc-usage-rights/` 14 / 0 / 8.6 (was 9; four windows of
+growth: 6, 7, 9, 14, still no visible query); `how-to-do-influencer-marketing/`
+11 / 0 / 9.8 (was 5); `/blog/` 6 / 0 / 3.7; `paying-influencers...` 6 / 0 / 9.2;
+`seeding-vs-paid...` 6 / 0 / 5.5; `influencers-in-toronto/` 4 / 0 / 8;
+`micro-vs-nano-creators/` 4 / 0 / 9.2; `engagement-rate-explained/` 3 / 0 / 6;
+`toronto-creator-rates/` 1 / 0 / 9; `measure-influencer-campaign...` 1 / 0 / 8.
+App: `/terms` 5, `/privacy`, `/creator-agreement`, `/ad-rights-rider` 3 each.
+Canada 40 impressions and all 9 clicks; USA 21, India 13, UK 8. "sixth degree"
+got zero clicks for a fourth window; the 180-character homepage description
+(PR #28) is still live. No cannibalization: every non-brand query lands on one
+page.
+
+URL Inspection, this run on all 18 sitemap URLs: 17 PASS, indexed, Google and
+user canonical the apex (`/` crawled 2026-11-25, `/blog/` 2026-11-18).
+**`toronto-creator-rates/` is "Crawled - currently not indexed"** (last crawl
+2026-09-27). Earlier runs inspected only four URLs, so the drop date is
+unknown; the page still drew one impression inside this window. It is linked
+from 13 posts, so discovery is not the cause; Google crawled it and chose not
+to keep it. Four other posts have not been recrawled since mid-September
+(kpis, measure, agency-vs-marketplace, find-micro-influencers), and
+micro-vs-nano not since 2026-07-29. The three newer posts are unmerged in
+PR #24 and cannot be inspected. Inspect all sitemap URLs every run from now on.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses.
+Drift unchanged: homepage description 180 characters (PR #28), 6
+`app.sixthdegree.app/login` links on the homepage (founder call), app sitemap
+lastmod dates (app PR #40).
+
+Content decision: rebuilt `toronto-creator-rates.md` instead of a new post. It
+is the only page Google dropped, it is the price page every Toronto post links
+to, and it had gone four months without a change. Added a direct answer in the
+first paragraph, a "What you pay on top of the creator's fee" section (product
+at cost, agency or platform fee with our published 10% / 12.4%, HST and the
+$30,000 threshold), and a "Quick answers" section (10,000-follower pricing,
+free product, flat fee vs commission, monthly bookings, restaurants, Toronto vs
+other cities, answered honestly as "we don't know"). Title now says
+"Influencer Rates" and "Charge", the words people search; the description
+leads with "How much". Anchor text across ten posts follows the new title. The
+closing section now points at the waitlist instead of an email address.

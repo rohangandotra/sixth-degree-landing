@@ -351,3 +351,19 @@ methods.
   GSC-driven: top blog page by impressions, zero clicks, and it predated the
   1.1 rider. If the app's rider changes again, update this post in the same week.
 - PR #24 now holds three unpublished posts and three expansions of live pages.
+
+## 2026-11-30 update
+
+- `toronto-creator-rates.md` rebuilt (the run's piece, not a new post) after
+  URL Inspection showed it "Crawled - currently not indexed". New: a direct
+  answer up top, "What you pay on top of the creator's fee", and "Quick
+  answers". Retitled "Toronto Influencer Rates: What Creators Charge in 2026".
+  The platform fee figures (10% by pre-authorized debit, 12.4% by card) mirror
+  the homepage FAQ; if the homepage changes, change this post the same week.
+  The title carries a year: retitle for 2027 in January, and only move the
+  ranges if the founders have seen quotes outside them.
+- After PR #24 merges, a founder should use "Request indexing" in Search
+  Console on the rates post. If it is still not indexed four weeks after that,
+  the next move is merging its unique parts into the Toronto pillar and
+  redirecting, not a third rewrite.
+- PR #24 now holds three unpublished posts and four expansions of live pages.

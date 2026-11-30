@@ -42,7 +42,7 @@ A reel usually costs more than a static post, often double, because it takes lon
 
 So the same $1,000 could buy four nano reels, eight nano static posts, two micro static posts, or one strong micro reel with a story set attached. Four different campaigns, same budget. That's why "what's your rate?" is an incomplete question. Ask for the rate per deliverable, then match the deliverable to the goal. Stories with a code when you want measurable orders. A reel when you want reach. A static post for most things in between.
 
-We published a full rate table by tier and deliverable in [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/).
+We published a full rate table by tier and deliverable in [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/).
 
 ## How a Toronto brand should decide
 

@@ -25,7 +25,7 @@ A usage-rights agreement that actually holds up has four parts, and skipping any
 
 **Duration.** Does the license run for a fixed window, thirty days, ninety days, six months, or is it perpetual? "Perpetual" needs to be an explicit word in the agreement, not an assumption either side arrives at on their own. A time-boxed license also needs a start date and an end rule, covered below.
 
-**Compensation.** Paid usage is priced on top of the base rate, not folded into it silently. [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the range we see most often in Toronto: 25% to 100% on top of the organic rate, depending mostly on duration and whether the usage is exclusive. The number should be visible before either side commits, not negotiated after the content is already shot.
+**Compensation.** Paid usage is priced on top of the base rate, not folded into it silently. [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the range we see most often in Toronto: 25% to 100% on top of the organic rate, depending mostly on duration and whether the usage is exclusive. The number should be visible before either side commits, not negotiated after the content is already shot.
 
 **What doesn't change.** The creator still owns the underlying content; a usage rider is a license, not a sale. Edits should be limited to cropping and platform formatting, not rewriting what the creator said or did on camera. And unless exclusivity was specifically agreed and paid for, the creator is still free to work with other brands, including competitors.
 

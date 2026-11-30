@@ -276,3 +276,11 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Webnames.ca blog, Write for Us** (blog.webnames.ca) - Canadian registrar's blog taking guest posts that help Canadian small businesses succeed online. Pitch the usage-rights explainer as a small-business how-to.
 - **TechWyse, Write for Us** (techwyse.com/write-for-us) - Toronto internet marketing agency with published guest post guidelines and an editorial contact. Pitch a Toronto piece on pricing a first creator campaign.
 - **That Digital Take with Torri Webster** (omny.fm/shows/that-digital-take-with-torri-webster) - Toronto-hosted podcast with creator-economy guests. No guest form found; a direct note to the host.
+
+## Suggested 2026-11-30
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **TABIA, Toronto Association of Business Improvement Areas** (toronto-bia.com) - the umbrella body for the city's BIAs, whose members are the neighbourhood shops and restaurants the rates post is written for. Offer the rates page as a member resource for a BIA newsletter.
+- **DMZ "Oh Canada" tech directory** (dmz.torontomu.ca/oh-canada-directory) - Toronto Metropolitan University's directory of Canadian-built tech companies. Ask whether it takes submissions and send the listing.
+- **Web Hosting Canada blog, Write for Us** (whc.ca) - Canadian host whose blog invites small business owners and entrepreneurs to contribute. Pitch "what a first creator campaign costs a Canadian small business".

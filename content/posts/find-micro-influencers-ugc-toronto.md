@@ -39,7 +39,7 @@ A profile that looks right can still be wrong. Thirty seconds of checking saves 
 
 ## Writing an opener that gets a reply
 
-Once you've got a shortlist, how you ask matters as much as who you ask. A message that just says "love your content, what are your rates?" makes the creator do the work of guessing your budget and scope, so you either get a quote padded to cover every possibility or a lowball that turns into scope creep later. Name the deliverable, the timeline, and roughly what you're expecting to pay. [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has current ranges by tier and deliverable if you're not sure what to name.
+Once you've got a shortlist, how you ask matters as much as who you ask. A message that just says "love your content, what are your rates?" makes the creator do the work of guessing your budget and scope, so you either get a quote padded to cover every possibility or a lowball that turns into scope creep later. Name the deliverable, the timeline, and roughly what you're expecting to pay. [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has current ranges by tier and deliverable if you're not sure what to name.
 
 One more thing worth naming upfront, especially for UGC work: are you only using the content once, for the creator's own post, or do you also want to repost it, run it as an ad, or keep using it after the campaign ends? Usage rights are the single most common source of after-the-fact disagreement between brands and creators, and naming the answer is a two-line addition to your first message, not a negotiation.
 

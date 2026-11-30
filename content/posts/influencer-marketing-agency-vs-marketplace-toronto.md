@@ -23,7 +23,7 @@ This is the model we built Sixth Degree around: a directory of human-verified To
 
 ## What each actually costs
 
-Whichever route you pick, the creator's own rate doesn't change much. [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current ranges by tier and format. What changes is everything stacked on top of that rate. A marketplace platform fee is usually a flat percentage of the deal, charged once, shown before you commit. An agency's management fee is a separate line, typically billed as a percentage of total campaign spend or a flat retainer, and it exists whether the campaign has three creators or thirty. For a single campaign with two or three Toronto creators, the agency fee and minimum often cost more than the creators themselves.
+Whichever route you pick, the creator's own rate doesn't change much. [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current ranges by tier and format. What changes is everything stacked on top of that rate. A marketplace platform fee is usually a flat percentage of the deal, charged once, shown before you commit. An agency's management fee is a separate line, typically billed as a percentage of total campaign spend or a flat retainer, and it exists whether the campaign has three creators or thirty. For a single campaign with two or three Toronto creators, the agency fee and minimum often cost more than the creators themselves.
 
 ## When the agency is the right call
 

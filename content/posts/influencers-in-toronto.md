@@ -29,7 +29,7 @@ Ranges we quote when Toronto brands ask, in Canadian dollars:
 | Reel / short video | $100 to $250 | $400 to $1,500+ |
 | Story set | $30 to $100 | $150 to $500 |
 
-Usage rights change the number: the base rate covers the creator posting to their own account, and running the same content as a paid ad from your brand's account typically adds 25% to 100% on top. The full table, including UGC-only pricing and two worked campaign budgets, is in [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/).
+Usage rights change the number: the base rate covers the creator posting to their own account, and running the same content as a paid ad from your brand's account typically adds 25% to 100% on top. The full table, including UGC-only pricing and two worked campaign budgets, is in [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/).
 
 ## Vetting before you hire
 
