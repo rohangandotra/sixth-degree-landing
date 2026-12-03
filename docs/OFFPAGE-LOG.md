@@ -195,3 +195,100 @@ See the current run's report for the ready-to-send text for each.
   the current process.
 
 See the current run's report for the ready-to-send text for each.
+
+## Suggested 2026-09-28
+
+Direct page fetches to all three domains below were blocked by this
+session's network egress policy (same recurring limitation as every prior
+run's off-page section, most recently 2026-09-17), so these are based on
+search-result snippets only; a founder should confirm the live submission
+flow before sending.
+
+- **Crunchbase** (crunchbase.com/add-new) — free company profile on the
+  highest-authority general startup/company database, distinct from every
+  prior suggestion (none of which cover this specific, very standard
+  directory). Create a free account, use the "Contribute Data" tool to add
+  a company profile with the standard fields (description, location,
+  category, website, founding date).
+- **StartupBlink** (startupblink.com/startups/add) — the Toronto Area
+  ecosystem currently lists 3,332 startups and over $3.02B in tracked
+  funding on StartupBlink's own ranking page. Distinct from Built In
+  Toronto (2026-09-03), TorontoStarts (2026-09-14), and Toronto Directory
+  (2026-09-07): this is a global ecosystem-ranking index rather than a
+  profile network, startup-community list, or local-business directory,
+  and a listing here also feeds the city's own aggregate ranking.
+- **F6S** (f6s.com) — international founder community and startup
+  directory with a free profile (company name, description, team, stage,
+  sector) and access to a deals/perks marketplace and accelerator program
+  matching. Distinct from every directory suggested so far: F6S is
+  founder-facing (perks, programs, cofounder/community matching) rather
+  than a company database (Crunchbase), an ecosystem ranking
+  (StartupBlink), or a local listing (Toronto Directory, Digital Main
+  Street).
+
+See the current run's report for the ready-to-send text for each.
+
+## Suggested 2026-10-19
+
+Search-snippet based; a founder should confirm each before sending.
+
+- **Riptidings** (riptidings.substack.com) - Canadian newsletter on content marketing and the creator economy.
+- **IAB Canada Creator Committee** (iabcanada.com) - industry body with a creator committee and a published piece on Canada's creator economy.
+- **Creator Diaries** (tally.so/r/wvVB0Q) - takes founder and creator profile submissions.
+
+## Suggested 2026-11-12
+
+Found by web search; the session's network could not open the pages, so check
+each one before sending.
+
+- **Influence Weekly** (influenceweekly.beehiiv.com) - weekly influencer-marketing roundup that has covered Canadian campaigns. News tip once the first managed campaign wraps.
+- **StartupA.ge** (startupa.ge/startups/country/canada) - free startup profile, listed under Canada automatically.
+- **Made in CA** (madeinca.ca) - Canadian business and data site with a contributor page; pitch an expert quote on what Toronto creators charge.
+
+## Suggested 2026-11-16
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **CanadianSME Small Business Podcast** (smbpodcast.ca, guest process at docs.canadiansme.ca) - active 2026 show for Canadian owners; guest interest goes through its contact form. Pitch: what small brands get wrong on a first creator campaign.
+- **TechToronto newsletter company profile form** (Google Form linked from techtoronto.org) - the concrete submission route behind the TechTO lead from 2026-09-14, which had no form at the time. Inclusion not guaranteed.
+- **Black Canadian Creators (BCANC)** (reletter.com/publications/black-canadian-creators-bcanc) - Toronto-hosted podcast, community and newsletter for Canadian creators. Creator-side reach for verification sign-ups; no submission route confirmed.
+
+## Suggested 2026-11-19
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Tech Help Canada business directory** (directory.techhelp.ca) - free Canadian directory browsable by province, city and industry; accepts listing requests.
+- **CanadaOne** (canadaone.com) - long-running Canadian small business resource with a business directory and article library; list the company and offer the Toronto rates or restaurant guide as a resource.
+- **Toronto Life "Submit a Tip"** (torontolife.com) - food desk covers the restaurant scene heavily. Hold until the first managed campaign wraps, then pitch a real local story, not the startup.
+
+## Suggested 2026-11-23
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Small Business BC contributor program** (smallbusinessbc.ca/article/want-write-small-business-bc) - takes articles from Canadian residents through a pitch form; contributors get a bio page with a site link. Pitch the four-week first campaign plan as a how-to.
+- **Startups In Canada (SinC)** (listed on producthunt.com/posts/startups-in-canada) - free national startup directory with self-serve listings.
+- **Marketing News Canada podcast** - national marketing show that has run influencer marketing episodes. No public guest form found; a direct note to the show.
+
+## Suggested 2026-11-26
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Webnames.ca blog, Write for Us** (blog.webnames.ca) - Canadian registrar's blog taking guest posts that help Canadian small businesses succeed online. Pitch the usage-rights explainer as a small-business how-to.
+- **TechWyse, Write for Us** (techwyse.com/write-for-us) - Toronto internet marketing agency with published guest post guidelines and an editorial contact. Pitch a Toronto piece on pricing a first creator campaign.
+- **That Digital Take with Torri Webster** (omny.fm/shows/that-digital-take-with-torri-webster) - Toronto-hosted podcast with creator-economy guests. No guest form found; a direct note to the host.
+
+## Suggested 2026-11-30
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **TABIA, Toronto Association of Business Improvement Areas** (toronto-bia.com) - the umbrella body for the city's BIAs, whose members are the neighbourhood shops and restaurants the rates post is written for. Offer the rates page as a member resource for a BIA newsletter.
+- **DMZ "Oh Canada" tech directory** (dmz.torontomu.ca/oh-canada-directory) - Toronto Metropolitan University's directory of Canadian-built tech companies. Ask whether it takes submissions and send the listing.
+- **Web Hosting Canada blog, Write for Us** (whc.ca) - Canadian host whose blog invites small business owners and entrepreneurs to contribute. Pitch "what a first creator campaign costs a Canadian small business".
+
+## Suggested 2026-12-03
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Founded in Canada** (tally.so/r/w5VM6b) - a national directory of Canadian-founded organizations taking listings through a form ahead of launch. Fee unknown; check before submitting.
+- **Ontario Business Podcast** (Apple Podcasts id1830838661; guest form tally.so/r/obDvDM) - a show for Ontario business owners with an open guest application. The two listings name different hosts, so confirm who runs it first.
+- **ORHMA, Ontario Restaurant Hotel & Motel Association** (orhma.com, info@orhma.com) - about 4,000 hospitality members, the audience for the food influencer post. No contributor program found; a direct note offering a member resource.

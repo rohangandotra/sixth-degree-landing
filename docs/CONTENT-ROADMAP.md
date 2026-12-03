@@ -214,20 +214,68 @@ this exact PR as stalled (see the 09-14 note above); it's now a genuine
 pattern, not a one-off. Flagged again, more strongly, as a founder action in
 this run's report.
 
-## Next, in priority order (updated 2026-09-24)
+## 2026-09-28 run: a new creator-safety spoke, not from this queue
+
+All three pillars and the ten spokes above are still published; the
+TikTok-rate spoke below is still blocked (re-checked again this run via
+web search, same content-mill sources disagreeing widely on the same
+tier, nothing new); GSC still shows no genuine keyword gap (7 total
+query-dimension rows this window, up slightly from 5, but the two new
+rows, "toronto influencer agency" and "ugc agency toronto," both already
+land on `influencer-marketing-agency-vs-marketplace-toronto/`; see
+`docs/GSC-LOG.md`). Rather than force an eleventh spoke onto an
+architecture that already covers goal-setting, tiers, rates, finding
+creators, briefing, usage rights, payment structure, contracts/tax,
+measurement, and KPIs, this run re-read the creator-side content
+specifically (thinner than the brand side: one spoke,
+`brand-deals-1000-10000-followers-canada.md`) and found a gap that isn't a
+pricing or process question at all: nothing on the platform addresses
+fraud. `brand-deals-1000-10000-followers-canada.md` has one paragraph on
+"exposure isn't payment" and fair product-for-post trades, but nothing on
+the actual scam patterns (upfront shipping fees, credential/account-access
+requests, mass-blast "you've been selected" messages) that a growing
+creator audience runs into. This ties authentically to the escrow value
+proposition without being a rewrite of the pricing/negotiation ground
+already covered. See `brand-deal-scam-red-flags.md` (2026-09-28) below.
+`brand-deals-1000-10000-followers-canada.md` got a reciprocal linking
+sentence in its product-for-post paragraph; `modified` bumped to
+2026-09-28.
+
+## Spokes (published), continued
+
+- `brand-deal-scam-red-flags.md` (2026-09-28) — the concrete red flags in a
+  fake brand-collaboration DM: upfront "shipping" fee requests, gift-card
+  or crypto payment, pressure to post before terms are confirmed, requests
+  for login credentials or one-time codes, unverifiable senders, and
+  mass-blast "you've been selected" messages, contrasted with what a real
+  offer looks like. Links to `brand-deals-1000-10000-followers-canada.md`,
+  `paying-influencers-canada-contracts-tax-basics.md`,
+  `ad-rights-rider-ugc-usage-rights.md`, and the Creator Agreement legal
+  page.
+- `influencer-ambassador-program-canada.md` (2026-11-16, Aaryan) - when a
+  small brand should move from one-off creator posts to an ongoing
+  ambassador program: picking from the first campaign's creators (four
+  questions), size and cadence (two to four creators, one post a month,
+  three-month terms), the written terms (deliverables, exit, fee, narrow
+  exclusivity, usage rights, disclosure every time), why a program crosses
+  the $500 T4A line when a single post does not, and the renewal review.
+  GSC-driven: "influencer programs canada" was the only non-brand query in
+  two straight windows. Both brand pillars got reciprocal links.
+
+## Next, in priority order (updated 2026-09-28)
 
 1. **"Instagram vs TikTok for Toronto creator campaigns: where to put your
    budget first."** Still held back on the TikTok-rate half. Re-checked
-   again this run: the same content-mill "2026 pricing guide" pages
-   (Hootsuite, Launchpoint, InfluenceFlow, InfluencerFee, Nowadays,
-   usesnippet.app, Gigapay, Topmate, plus a new canspace.ca guide this run)
-   still disagree with each other by 3 to 8x on the same tier, sometimes
-   within a single source's own summary. Not a citable source by the
-   `lib/deliverables.ts` bar. Keep checking each run; don't lower the bar.
+   again this run: the same content-mill "2026 pricing guide" pages still
+   disagree with each other by wide multiples on the same tier (nano rates
+   quoted anywhere from $10 to $1,000 across sources checked this run,
+   sometimes within a single source's own summary). Not a citable source by
+   the `lib/deliverables.ts` bar. Keep checking each run; don't lower the
+   bar.
 2. New GSC-driven or founder-requested topics as they surface. Query volume
    is still thin (see `docs/GSC-LOG.md`); once real gaps appear, let them
    override this list instead of continuing to guess. No genuine keyword
-   gap has surfaced yet as of 2026-09-24; every query with impressions
+   gap has surfaced yet as of 2026-09-28; every query with impressions
    already lands on a topically relevant published post.
 3. If the founder green-lights the near-me landing page proposed below,
    that becomes the top priority the run after it's approved: it's the only
@@ -254,3 +302,86 @@ piece's "how-to" section would substantially repeat a section that already
 exists in a published post, don't repeat it: cut to a pointer + link, the way
 the pillar links to the find-influencers post instead of re-listing its
 methods.
+
+## 2026-11-12 update
+
+- `influencers-in-toronto.md` expanded (the run's piece, not a new post): a
+  "What's different about hiring in Toronto" section (neighbourhood audiences,
+  the 416/905 split in Instagram's top cities, Canadian disclosure, the city's
+  content calendar) and a "From shortlist to posted" section linking the six
+  spokes it never linked (seeding vs paid, affiliate vs flat fee, brief,
+  paying in Canada, KPIs, measurement). Title and description rewritten for
+  CTR. Paying-influencers and brief posts got links back to the pillar.
+- Every post's "opening Fall 2026" became "onboarding our first campaigns by
+  invite". Do not put a launch date back in post copy unless the founders set one.
+
+## 2026-11-19 update
+
+- New spoke `toronto-food-influencers-restaurants.md` (Rohan, target "toronto
+  food influencers"): hosted meal vs paid post (valuing the comp honestly),
+  neighbourhood accounts over list accounts, running the visit, a five-line
+  restaurant brief with disclosure on comped meals, Winterlicious/Summerlicious
+  and patio timing, three ways to track covers, a $700 worked example on the
+  rate post's ranges. Links in from the Toronto pillar and the find-creators post.
+- Vertical spokes are a new seam: if this one earns impressions, the next
+  candidates are Toronto beauty/salon and fitness studio versions. Don't write
+  them until GSC shows the food one getting matched.
+
+## 2026-11-23 update
+
+- `how-to-do-influencer-marketing.md` expanded (the run's piece, not a new
+  post): a "How to start influencer marketing: a first campaign in four weeks"
+  section (readiness check, week-by-week order, shortlist six and sign two or
+  three, wait two weeks before judging, one decision per creator afterwards).
+  Description rewritten to carry "how to start". GSC-driven: "how to start
+  influencer marketing" is the first educational query to earn impressions and
+  it lands on this page. Do not write a separate "how to start" post; it would
+  compete with the pillar.
+- PR #24 now holds three unpublished posts and two pillar expansions. Until it
+  merges, prefer improving live pages over adding a fourth unpublished post.
+
+## 2026-11-26 update
+
+- `ad-rights-rider-ugc-usage-rights.md` expanded (the run's piece, not a new
+  post): sections on brand ads versus partnership ads (Spark Ads, whitelisting),
+  when the licence window starts and stops (dated example, the 1.1 rider's
+  start rule), and pricing extensions up front (worked $300 Reel example, the
+  rider's extension clause). Title now leads with "Influencer Usage Rights".
+  The "questions worth asking" section was cut to stay near 1,500 words.
+  GSC-driven: top blog page by impressions, zero clicks, and it predated the
+  1.1 rider. If the app's rider changes again, update this post in the same week.
+- PR #24 now holds three unpublished posts and three expansions of live pages.
+
+## 2026-11-30 update
+
+- `toronto-creator-rates.md` rebuilt (the run's piece, not a new post) after
+  URL Inspection showed it "Crawled - currently not indexed". New: a direct
+  answer up top, "What you pay on top of the creator's fee", and "Quick
+  answers". Retitled "Toronto Influencer Rates: What Creators Charge in 2026".
+  The platform fee figures (10% by pre-authorized debit, 12.4% by card) mirror
+  the homepage FAQ; if the homepage changes, change this post the same week.
+  The title carries a year: retitle for 2027 in January, and only move the
+  ranges if the founders have seen quotes outside them.
+- After PR #24 merges, a founder should use "Request indexing" in Search
+  Console on the rates post. If it is still not indexed four weeks after that,
+  the next move is merging its unique parts into the Toronto pillar and
+  redirecting, not a third rewrite.
+- PR #24 now holds three unpublished posts and four expansions of live pages.
+
+## 2026-12-03 update
+
+- `how-to-do-creator-marketing-ugc.md` expanded (the run's piece, not a new
+  post): "Hiring UGC creators in Toronto: when local matters" (when a shipped
+  product does not need a local creator, when a storefront does, the bio
+  search), "What a first UGC test costs" (replaces "Buy in batches"; a $900
+  worked test from the rates post's ranges, 30 days of ad rights on all six
+  clips, extend the winners), and one rule on genuine testimonials. The
+  description now carries "UGC creators in Toronto". The UGC figures mirror
+  `toronto-creator-rates.md`; change both together. `influencers-in-toronto.md`
+  links to it from the cost section.
+- All three pillars and the rates post have now had a second pass. Next
+  candidates for a refresh, by evidence: `micro-vs-nano-creators.md` (no
+  recrawl since July) and `find-micro-influencers-ugc-toronto.md` (zero
+  impressions, owns "find creators Toronto").
+- PR #24 now holds three unpublished posts and five expansions of live pages.
+  Nothing in it can rank until it merges.

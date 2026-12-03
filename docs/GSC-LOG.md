@@ -904,3 +904,526 @@ already shipped and merged; next entry is the first one that can actually
 show whether the direct-answer section moved its position. No other page
 crossed the volume needed to propose a title/description change this
 window.
+
+## 2026-09-28 (window: 2026-08-29 to 2026-09-25)
+
+| Target keyword | Impressions | Avg position | Change since 2026-09-24 |
+|---|---|---|---|
+| influencers in Toronto | 0 | n/a | no change |
+| Toronto influencers | 0 | n/a | no change |
+| find creators Toronto | 0 | n/a | no change |
+| hire influencers Toronto | 0 | n/a | no change |
+| influencer marketing Toronto | 0 | n/a | no change |
+| UGC creators Toronto | 0 | n/a | no change |
+| micro influencers Toronto | 0 | n/a | no change |
+| creators near me | 0 | n/a | no change |
+| influencers near me | 0 | n/a | no change |
+| how to do influencer marketing | 0 | n/a | no change |
+| how to do creator marketing | 0 | n/a | no change |
+| influencer marketing for small business | 0 | n/a | no change |
+| creator marketing | 0 | n/a | no change |
+
+Still zero impressions on every standing target keyword, eleventh straight
+entry. Query-dimension data site-wide is seven rows this window, up from
+five last entry: "sixth degree" (18 impressions, avg position 10.8, up from
+17/12.35), "6 degree" (1 impression, position 39, unchanged), "6th degree"
+(2 impressions, position 34.5, unchanged), "is 5 engagement rate good" (1
+impression, position 71, unchanged), "what is bad engagement rate" (2
+impressions, position 95, unchanged, still landing on
+`blog/engagement-rate-explained/`), and two new this window: "toronto
+influencer agency" (2 impressions, position 18) and "ugc agency toronto" (1
+impression, position 18), both landing on
+`influencer-marketing-agency-vs-marketplace-toronto/` (see below), which is
+showing up in the page table for the first time since it published almost a
+month ago.
+
+Page-level signal (`dimensions: ["page"]`, same window):
+
+| Page | Impressions | Clicks | Avg position |
+|---|---|---|---|
+| sixthdegree.app/ | 46 | 11 | 9.9 |
+| app.sixthdegree.app/ | 11 | 0 | 12.6 |
+| blog/engagement-rate-explained/ | 18 | 0 | 79.2 |
+| sixthdegree.app/blog/ | 8 | 1 | 17.1 |
+| ad-rights-rider-ugc-usage-rights/ | 4 | 0 | 8.0 |
+| influencers-in-toronto/ | 3 | 0 | 10.0 |
+| brand-deals-1000-10000-followers-canada/ | 2 | 0 | 3.5 |
+| influencer-marketing-agency-vs-marketplace-toronto/ | 2 | 0 | 18.0 |
+| how-to-brief-an-influencer/ | 2 | 0 | 5.0 |
+| seeding-vs-paid-influencer-marketing/ | 2 | 0 | 6.0 |
+| toronto-creator-rates/ | 2 | 0 | 31.5 |
+| find-micro-influencers-ugc-toronto/ | 1 | 0 | 8.0 |
+| how-to-do-influencer-marketing/ | 1 | 0 | 4.0 |
+
+Thirteen page rows again, same count as last entry but different
+composition: `influencer-marketing-agency-vs-marketplace-toronto/` enters
+the table for the first time (2 impressions, position 18, matching the two
+new queries above); `how-to-do-creator-marketing-ugc/` (1 impression last
+entry) drops out, consistent with the in-and-out noise pattern at this
+volume. `sixthdegree.app/` picked up its best impression count yet again
+(46, up from 43) with clicks essentially flat (11 vs 12) and position
+improved (9.9 vs 10.21); still too small a sample to call a firm trend but
+now four straight entries moving the same direction. `app.sixthdegree.app/`
+eased further (13 to 11 impressions); no site change explains it, same
+noise caveat as last entry. `ad-rights-rider-ugc-usage-rights/` held its
+recent swing (9.5 to 8.0 on roughly the same volume). `toronto-creator-rates/`
+is now flat at position 31.5 for a fifth straight entry; no new query data
+points to a specific content gap the way the engagement-rate page's direct
+questions did, so this remains a watch item rather than an action.
+`seeding-vs-paid-influencer-marketing/` swung from position 46.57 to 6.0,
+its best position on record, though impressions dropped from 7 to 2 in the
+same window; a real improvement is plausible but the sample is too small
+this entry to call it one over noise, watch next entry.
+`engagement-rate-explained/` is unchanged for a third straight entry (18
+impressions, position 79.2, 0 clicks); the 2026-09-21 direct-answer fix
+still hasn't shown any movement, which continues to read as the
+already-diagnosed ranking-age/backlink problem rather than a title or
+content issue, so no further copy change is proposed this entry.
+`measure-influencer-campaign-without-fake-attribution/`,
+`creator-marketing-kpis-what-to-track/`, `how-to-do-creator-marketing-ugc/`,
+`paying-influencers-canada-contracts-tax-basics/`, and
+`affiliate-vs-flat-fee-influencer-payment/` are all absent from the page
+table this entry (the last two are simply too new to have accumulated
+volume yet); `micro-vs-nano-creators/` remains absent for a tenth straight
+entry.
+
+URL Inspection API status (required check, homepage / blog index / two most
+recent live posts):
+
+| URL | Verdict | Coverage | Last crawl |
+|---|---|---|---|
+| sixthdegree.app/ | PASS | Submitted and indexed | 2026-09-17 |
+| sixthdegree.app/blog/ | PASS | Submitted and indexed | 2026-09-13 |
+| blog/paying-influencers-canada-contracts-tax-basics/ | PASS | Submitted and indexed | 2026-09-27 |
+| blog/affiliate-vs-flat-fee-influencer-payment/ | PASS | Submitted and indexed | 2026-09-22 |
+
+All four green, including a fresh crawl on the newest post three days after
+it published. This entry's pair rolls forward once this run's new post
+(`brand-deal-scam-red-flags/`) merges: the next entry's required pair
+becomes `brand-deal-scam-red-flags/` and
+`paying-influencers-canada-contracts-tax-basics/`.
+
+Sitemap coverage: `sixthdegree.app/sitemap.xml` (live, fetched at audit
+time, before this run's build) has 18 URLs (16 posts + home + blog index),
+matching the 16 posts merged to main via PR #23; parity confirmed (GSC's
+own `sitemaps.list` also reports 18 submitted for this sitemap, same day).
+This run's build adds the new post and the one reciprocal-link edit,
+bringing the local working tree to 19 URLs (17 posts + home + blog index);
+that count reaches prod once this run's PR merges.
+`app.sixthdegree.app/sitemap.xml` still lists exactly its 4 legal pages, as
+expected.
+
+Cannibalization / CTR analysis: still thin (7 total query-dimension rows
+this window, up from 5). No new keyword gap surfaced: the two new
+near-target queries above both land on a topically relevant already-published
+page. `engagement-rate-explained/` remains the biggest CTR watch item (18
+impressions, position 79.2, 0 clicks), unchanged for a third straight entry
+since the fix merged; see above for why no further action is proposed. No
+other page crossed the volume needed to propose a title/description change
+this window.
+
+This run's audit (redirects, canonicals, JSON-LD, sitemap-vs-routes parity,
+robots.txt, llms.txt, PRE-LAUNCH-state CTA/sign-in-link check, internal link
+health on the two newest posts) found no drift; no safe-fixes PR was opened
+this run.
+
+## 2026-10-08 (window: 2026-09-09 to 2026-10-06)
+
+Thin window again. Query rows: "sixth degree" 20 impressions / 4 clicks /
+position 8.4 (brand); "toronto influencer agency" 2 / 0 / 18;
+"ugc agency toronto" 1 / 0 / 18; "6th degree" 2 / 0 / 34.5; two other
+brand-name variants and one unrelated foreign-language query. None of the
+standing (a), (b), (c) target phrases has impressions yet; all rows stay at
+zero and visible.
+
+Page rows (impressions / clicks / position): `/` 57 / 11 / 7.1;
+`/blog/` 8 / 0 / 17.2; `ad-rights-rider-ugc-usage-rights/` 6 / 0 / 8.5;
+`paying-influencers-canada-contracts-tax-basics/` 5 / 1 / 7.6;
+`influencers-in-toronto/` 4 / 0 / 13.8; `affiliate-vs-flat-fee-influencer-payment/`
+2 / 0 / 9; `how-to-brief-an-influencer/` 2 / 0 / 5;
+`seeding-vs-paid-influencer-marketing/` 2 / 0 / 8.5;
+`influencer-marketing-agency-vs-marketplace-toronto/` 2 / 0 / 18;
+`how-to-do-influencer-marketing/` 1 / 0 / 4; `find-micro-influencers-ugc-toronto/`
+1 / 0 / 7; `app.sixthdegree.app/` 5 / 0 / 13.6.
+
+URL Inspection: `/` PASS (crawled 2026-10-05), `/blog/` PASS (2026-09-13),
+`paying-influencers-canada-contracts-tax-basics/` PASS (2026-09-27),
+`affiliate-vs-flat-fee-influencer-payment/` PASS (2026-09-22). All indexed,
+apex canonical.
+
+Audit: 200s on all fetched URLs; www 308s to apex; app `/blog/*` 308s to the
+apex blog; live sitemap has 18 URLs matching the posts on main; homepage JSON-LD
+parses. Drift: the founder-merged landing restructure (PR #25, 2026-10-05)
+put `app.sixthdegree.app/login` links back on the homepage, which the
+pre-launch state had removed. Not reverted (founder's own change); flagged.
+`brand-deal-scam-red-flags` (PR #24) still unmerged.
+
+Content decision: no new post this run. Impressions are too sparse to pick a
+GSC-driven topic, and PR #24 has sat unmerged for 10 days; stacking more
+unmerged posts adds nothing.
+
+## 2026-10-12 (window: 2026-09-14 to 2026-10-10)
+
+Still thin. Queries: "sixth degree" 23 impressions / 7 clicks / position 6
+(brand); "toronto influencer agency" 2 / 0 / 18; "ugc agency toronto" 1 / 0 / 18;
+"6th degree" 2 / 0 / 34.5; two other brand-name variants and one unrelated
+foreign-language query. No (a), (b) or (c) target phrase has impressions;
+rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 62 / 16 / 6.8; `/blog/` 9 / 0 / 15.6;
+`paying-influencers-canada-contracts-tax-basics/` 6 / 1 / 8.7;
+`ad-rights-rider-ugc-usage-rights/` 6 / 0 / 8.5; `influencers-in-toronto/` 4 / 0 / 13.8;
+`seeding-vs-paid-influencer-marketing/` 4 / 0 / 8.5; two each for affiliate,
+brief and agency-vs-marketplace; one for find-micro-influencers.
+
+URL Inspection: `/` and `/blog/` PASS, apex canonical. Both newest posts
+(paying-influencers, affiliate) PASS (see run report).
+
+Audit: 200s on all fetched URLs; www and app `/blog/*` 308 correctly; live
+sitemap 18 URLs, parity with main; JSON-LD parses everywhere. Drift unchanged:
+homepage still carries `app.sixthdegree.app/login` links (founder's PR #25).
+`brand-deal-scam-red-flags` (PR #24) still unmerged.
+
+Content decision: no new post. Too little query data to pick a GSC-driven
+topic, and an unmerged post is still waiting.
+
+## 2026-10-15 (window: 2026-09-16 to 2026-10-13)
+
+Unchanged from 10-12. Queries: "sixth degree" 23 impressions / 7 clicks /
+position 6 (brand); "toronto influencer agency" 2 / 0 / 18; "ugc agency toronto"
+1 / 0 / 18; "6th degree" 2 / 0 / 34.5; two unrelated variants. No (a), (b) or (c)
+target phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 60 / 16 / 6.2; `/blog/` 9 / 0 / 7.7;
+`paying-influencers-canada-contracts-tax-basics/` 8 / 1 / 8.1;
+`ad-rights-rider-ugc-usage-rights/` 6 / 0 / 8.5; `influencers-in-toronto/` 4 / 0 / 13.8;
+`seeding-vs-paid-influencer-marketing/` 4 / 0 / 8.5; others 1 to 2.
+
+URL Inspection: `/`, `/blog/`, paying-influencers, affiliate-vs-flat-fee all PASS,
+apex canonical. Audit: all fetched URLs 200; www 308s to apex; app `/blog/*` 308s
+to the apex blog; sitemap 18 URLs; homepage JSON-LD parses. Drift unchanged:
+homepage carries 6 `app.sixthdegree.app/login` links (founder PR #25); /blog/ has none.
+PR #24 still open.
+
+Content decision: no new post (too little query data; PR #24 unmerged 17 days).
+
+## 2026-10-19 (window: 2026-09-20 to 2026-10-17)
+
+Unchanged in kind. Queries: "sixth degree" 25 impressions / 7 clicks / position 5.6
+(brand); "toronto influencer agency" 2 / 0 / 18; "ugc agency toronto" 1 / 0 / 18;
+"degree 6" 1 / 0 / 4; one unrelated foreign-language query. No (a), (b) or (c)
+target phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 64 / 15 / 5.2; `/blog/` 9 / 0 / 6.8;
+`paying-influencers-canada-contracts-tax-basics/` 10 / 1 / 7.3;
+`ad-rights-rider-ugc-usage-rights/` 5 / 0 / 7.8; `influencers-in-toronto/` 5 / 0 / 17.4;
+`seeding-vs-paid-influencer-marketing/` 4 / 0 / 8.5; others 1 to 3.
+`app.sixthdegree.app/terms` 5 impressions (app legal pages are indexed, fine).
+
+URL Inspection: `/`, `/blog/`, influencers-in-toronto, how-to-brief-an-influencer all
+PASS, apex canonical. Audit: all fetched URLs 200; www 308s to apex (home, /blog/,
+a post); app `/blog/<slug>/` 308s (via /blog/<slug>) to the apex blog; sitemap 18
+URLs, parity with blog dirs; all JSON-LD parses; one canonical per page. Drift
+unchanged: live homepage carries 6 `app.sixthdegree.app/login` links (founder PR #25).
+PR #24 still open (21 days).
+
+Content decision: no new post. Pillars and named spokes all exist; no query gap.
+
+## 2026-11-12 (window: 2026-10-13 to 2026-11-10)
+
+First run since 10-19 (three-week gap). Queries: "sixth degree" 20 impressions /
+1 click / position 7.5 (brand; was 25 / 7 / 5.6); "6th degree" 3 / 1 / 13.7;
+"6 degree" 2 / 0 / 5; "influencer programs canada" 1 / 0 / 95 (first non-brand
+Canada query, on `/blog/`); other brand variants. "toronto influencer agency"
+and "ugc agency toronto" dropped out of the window. No (a), (b) or (c) target
+phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 71 / 10 / 7.2; `/blog/` 16 / 1 / 11.6;
+`influencers-in-toronto/` 10 / 0 / 10.9; `paying-influencers-canada-contracts-tax-basics/`
+7 / 0 / 6.9; `micro-vs-nano-creators/` 5 / 0 / 8.6; `ad-rights-rider-ugc-usage-rights/`
+4 / 0 / 7.8; `toronto-creator-rates/` 4 / 0 / 6.8; `engagement-rate-explained/` 3 / 0 / 7;
+`find-micro-influencers-ugc-toronto/` 1 / 1 / 8; homepage `#fragment` URLs now
+show up separately (new landing nav, PR #27). App: `/terms` 9, `/privacy` 4,
+`/creator-agreement` 3, `/ad-rights-rider` 3, `/login` 2.
+
+Brand CTR fell: homepage clicks 15 to 10 and "sixth degree" clicks 7 to 1 since
+the redesign. The live meta description is 180 characters (cut off in results);
+a 155-character rewrite is proposed on `claude/seo-weekly-landing`.
+
+URL Inspection: `/` PASS (crawled 2026-10-28), `/blog/` PASS (2026-10-11),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, apex canonical.
+
+Audit: all fetched URLs 200; www 308s to apex (home, /blog/, a post); app
+`/blog` and `/blog/<slug>/` 308 to the apex blog; live sitemap 18 URLs, equal to
+main; every page has exactly one self canonical and all JSON-LD parses. App
+robots/sitemap match `app/sitemap.ts` (4 legal pages). Drift unchanged: live
+homepage carries 6 `app.sixthdegree.app/login` links (founder's PR #25/#27).
+PR #24 still open (45 days); main merged into it this run (sitemap conflict
+resolved by regenerating).
+
+Content decision: expanded the Toronto pillar (highest-impression post, sitting
+at position 10.9 with no clicks): new Toronto-specific section, a hiring-steps
+section linking the six newer spokes it never linked, a sharper title and
+description. Swept "opening Fall 2026" out of every post (it goes false in
+five weeks) for "onboarding our first campaigns by invite", matching the
+homepage FAQ.
+
+## 2026-11-16 (window: 2026-10-17 to 2026-11-14)
+
+Totals: 89 impressions, 11 clicks, average position 8.3. Queries: "sixth degree"
+22 / 1 / 7.3 (was 20 / 1 / 7.5); "6th degree" 3 / 1 / 13.7; "6 degree" 2 / 0 / 5;
+"influencer programs canada" 1 / 0 / 95 on `/blog/` (second entry in a row,
+and now the subject of a new post); other brand variants. No (a), (b) or (c)
+target phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 71 / 9 / 7.2; `/blog/` 15 / 1 / 12.4;
+`influencers-in-toronto/` 8 / 0 / 8.2 (was 10.9: first movement since the
+11-12 expansion, which is still unmerged in PR #24, so this is not from that);
+`paying-influencers-canada-contracts-tax-basics/` 5 / 0 / 9;
+`ad-rights-rider-ugc-usage-rights/` 4 / 0 / 7.2; `micro-vs-nano-creators/` 4 / 0 / 10;
+`toronto-creator-rates/` 4 / 0 / 6.8; `engagement-rate-explained/` 3 / 0 / 7;
+`find-micro-influencers-ugc-toronto/` 1 / 1 / 8; `measure-influencer-campaign...` 1 / 0 / 8;
+`seeding-vs-paid...` 1 / 0 / 1. App: `/terms` 6, legal pages 3 each, `/login` 2.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-10-11),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical both the apex URL.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app
+`/blog` and `/blog/<slug>/` 308 to the apex blog (the slashed form takes two
+hops: app strips the slash, then redirects); live sitemap 18 URLs, equal to
+main; every live page has exactly one self canonical and all JSON-LD parses.
+App robots/sitemap unchanged (4 legal pages). Drift unchanged: live homepage
+meta description 180 characters (fix in PR #28, unmerged) and 6
+`app.sixthdegree.app/login` links on the homepage (founder's redesign).
+
+Content decision: new spoke `influencer-ambassador-program-canada` (target
+"influencer program canada"), the only non-brand query with impressions two
+runs running and a topic no post covered: moving from one-off posts to an
+ongoing program. Reciprocal links added from both brand pillars.
+
+## 2026-11-19 (window: 2026-10-21 to 2026-11-17)
+
+Totals: 83 impressions, 7 clicks, average position 8.6 (was 89 / 11 / 8.3).
+Queries: "sixth degree" 21 / 0 / 7.4 (was 22 / 1 / 7.3); "6th degree" 4 / 1 / 15.2;
+"6 degree" 2 / 0 / 5; "influencer programs canada" 1 / 0 / 95 (third window running);
+other brand variants. No (a), (b) or (c) target phrase has impressions; rows stay
+at zero and visible.
+
+Pages (impressions / clicks / position): `/` 66 / 6 / 7.6; `/blog/` 15 / 0 / 11.5;
+`influencers-in-toronto/` 9 / 0 / 7.8 (was 8.2, 10.9 before that); `ad-rights-rider-ugc-usage-rights/`
+6 / 0 / 7.7; `engagement-rate-explained/` 6 / 0 / 6.5; `micro-vs-nano-creators/` 6 / 0 / 9.5;
+`seeding-vs-paid...` 5 / 0 / 6.4; `paying-influencers...` 4 / 0 / 8.8; `toronto-creator-rates/`
+4 / 0 / 6.8; `find-micro-influencers-ugc-toronto/` 1 / 1 / 8. Homepage `#faq`, `#how`,
+`#who` 2 each. App: `/terms` 8, `/privacy`, `/creator-agreement`, `/ad-rights-rider` 6 each, `/login` 2.
+"sixth degree" got zero clicks at position 7.4: the 180-character homepage
+description (PR #28) is still live.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-11-18),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical the apex. (The three newer posts are
+still unmerged in PR #24, so they are not live and cannot be inspected.)
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses. App
+robots/sitemap unchanged. Drift unchanged: homepage description 180 characters and
+6 `app.sixthdegree.app/login` links on the homepage.
+
+Content decision: new spoke `toronto-food-influencers-restaurants` (target
+"toronto food influencers"). Food is the biggest Toronto creator category and
+restaurants are the most common small local buyer; no post covered the
+restaurant-specific parts (hosted meal vs fee, running the visit, tracking covers
+with no checkout link). Toronto pillar and find-creators post link to it.
+
+## 2026-11-23 (window: 2026-10-25 to 2026-11-21)
+
+Totals: 85 impressions, 10 clicks, average position 7.5 (was 83 / 7 / 8.6).
+Queries: "sixth degree" 20 / 0 / 7.5 (was 21 / 0 / 7.4); "6th degree" 4 / 1 / 15.2;
+"6 degree" 2 / 0 / 5; **"how to start influencer marketing" 2 / 0 / 1 on
+`how-to-do-influencer-marketing/`** (new: the first educational, bucket (c)
+adjacent query to show at all); other brand variants. "influencer programs
+canada" dropped out after three windows. No exact (a), (b) or (c) target
+phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 62 / 10 / 7.3; `/blog/` 8 / 0 / 5.4
+(was 15 / 0 / 11.5); `ad-rights-rider-ugc-usage-rights/` 7 / 0 / 7.9;
+`paying-influencers...` 7 / 0 / 9.1; `seeding-vs-paid...` 6 / 0 / 5.5;
+`influencers-in-toronto/` 4 / 0 / 8 (was 9 / 0 / 7.8); `how-to-do-influencer-marketing/`
+3 / 0 / 13.3 (back in the table); `engagement-rate-explained/` 3 / 0 / 6;
+`micro-vs-nano-creators/` 3 / 0 / 9; `toronto-creator-rates/` 1 / 0 / 9;
+`measure-influencer-campaign...` 1 / 0 / 8. Homepage `#faq`, `#how`, `#who` 2 each.
+App: `/terms` 5, `/privacy`, `/creator-agreement`, `/ad-rights-rider` 3 each, `/login` 2.
+Five of the ten clicks came on one day (2026-11-21), all on the homepage and
+none attributed to a visible query. "sixth degree" itself got zero clicks for
+a second window; the 180-character homepage description (PR #28) is still live.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-11-18),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical the apex. The three newer posts are
+unmerged in PR #24 and cannot be inspected.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses. App
+robots/sitemap unchanged (4 legal pages). Drift unchanged: homepage description
+180 characters and 6 `app.sixthdegree.app/login` links on the homepage.
+
+Content decision: expanded pillar 2 instead of a new post. The one new query is
+"how to start influencer marketing", it already lands on the pillar, and the
+pillar had no starting sequence (it is a decision guide that links out). Added
+"How to start influencer marketing: a first campaign in four weeks" and put
+"how to start" in the description. A separate "how to start" post would have
+competed with the pillar for the same query.
+
+## 2026-11-26 (window: 2026-10-27 to 2026-11-24)
+
+Totals: 89 impressions, 11 clicks, average position 6.8 (was 85 / 10 / 7.5).
+Queries: "sixth degree" 19 / 0 / 7.2 (was 20 / 0 / 7.5); "6th degree" 4 / 1 / 15.3;
+**"how to start influencer marketing" 3 / 0 / 2.7** on `how-to-do-influencer-marketing/`
+(was 2 / 0 / 1; second window running); "how to become an influencer marketer"
+1 / 0 / 15 on the same page (new, career intent, not ours to chase); "6 degree"
+2 / 0 / 5; other brand variants. No exact (a), (b) or (c) target phrase has
+impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 61 / 11 / 6.1 (was 62 / 10 / 7.3);
+`ad-rights-rider-ugc-usage-rights/` 9 / 0 / 8.3 (was 7 / 0 / 7.9; now the
+top blog page by impressions, three windows of growth: 6, 7, 9); `/blog/` 8 / 0 / 5;
+`paying-influencers...` 7 / 0 / 9.1; `seeding-vs-paid...` 7 / 0 / 4.9;
+`how-to-do-influencer-marketing/` 5 / 0 / 12.2 (was 3); `influencers-in-toronto/`
+4 / 0 / 8; `engagement-rate-explained/` 3 / 0 / 6; `micro-vs-nano-creators/` 3 / 0 / 9;
+`toronto-creator-rates/` 1 / 0 / 9; `measure-influencer-campaign...` 1 / 0 / 8.
+Homepage `#faq`, `#how`, `#who` 1 each. App: `/terms` 5, `/privacy`,
+`/creator-agreement`, `/ad-rights-rider` 3 each, `/login` 1. "sixth degree" got
+zero clicks for a third window; the 180-character homepage description (PR #28)
+is still live. No cannibalization: every non-brand query lands on one page.
+
+URL Inspection: `/` PASS (crawled 2026-11-16), `/blog/` PASS (2026-11-18),
+paying-influencers PASS (2026-09-27), affiliate-vs-flat-fee PASS (2026-09-22).
+All indexed, Google and user canonical the apex. The two older posts have not
+been recrawled in two months. The three newer posts are unmerged in PR #24 and
+cannot be inspected.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses.
+Drift unchanged on the landing site: homepage description 180 characters (fix
+waiting in PR #28) and 6 `app.sixthdegree.app/login` links on the homepage (from
+the 2026-10-19 redesign; left alone, founder call). New drift found in the app:
+`app/sitemap.ts` lastmod dates were older than the four legal pages' own "Last
+updated" lines (the rider said 2026-07-08, the page says 2026-09-20). Fixed on
+the app repo's `claude/seo-weekly-review` branch.
+
+Content decision: expanded `ad-rights-rider-ugc-usage-rights.md` instead of a new
+post. It is the top blog page by impressions with zero clicks, and it described
+the 1.0 rider: nothing on the start rule or extensions that 1.1 added in
+September. Added three sections (brand ads versus partnership ads, when the
+window starts and stops with a dated example, pricing extensions with a worked
+example), cut the "questions worth asking" section they replace, and led the
+title with "influencer usage rights", the phrase people search, keeping "ad
+rights rider" in it. PR #24 still holds three unpublished posts, so a fourth
+unpublished post would have added nothing live.
+
+## 2026-11-30 (window: 2026-10-30 to 2026-11-27)
+
+Totals: 107 impressions, 9 clicks, average position 7.8 (was 89 / 11 / 6.8).
+First window over 100 impressions; the gain is blog pages, not the homepage.
+Queries: "sixth degree" 21 / 0 / 7.3 (was 19 / 0 / 7.2); **"how to start
+influencer marketing" 6 / 0 / 2.5** on `how-to-do-influencer-marketing/` (was
+3 / 0 / 2.7; third window running: 2, 3, 6); "influencer marketing tips for
+college students" 1 / 0 / 1 on the same page (new, not ours to chase); "how to
+become an influencer marketer" 1 / 0 / 15; "6th degree" 4 / 0 / 18.8;
+"6 degree" 4 / 0 / 17.5; other brand variants. No exact (a), (b) or (c) target
+phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 69 / 9 / 7.5 (was 61 / 11 / 6.1);
+`ad-rights-rider-ugc-usage-rights/` 14 / 0 / 8.6 (was 9; four windows of
+growth: 6, 7, 9, 14, still no visible query); `how-to-do-influencer-marketing/`
+11 / 0 / 9.8 (was 5); `/blog/` 6 / 0 / 3.7; `paying-influencers...` 6 / 0 / 9.2;
+`seeding-vs-paid...` 6 / 0 / 5.5; `influencers-in-toronto/` 4 / 0 / 8;
+`micro-vs-nano-creators/` 4 / 0 / 9.2; `engagement-rate-explained/` 3 / 0 / 6;
+`toronto-creator-rates/` 1 / 0 / 9; `measure-influencer-campaign...` 1 / 0 / 8.
+App: `/terms` 5, `/privacy`, `/creator-agreement`, `/ad-rights-rider` 3 each.
+Canada 40 impressions and all 9 clicks; USA 21, India 13, UK 8. "sixth degree"
+got zero clicks for a fourth window; the 180-character homepage description
+(PR #28) is still live. No cannibalization: every non-brand query lands on one
+page.
+
+URL Inspection, this run on all 18 sitemap URLs: 17 PASS, indexed, Google and
+user canonical the apex (`/` crawled 2026-11-25, `/blog/` 2026-11-18).
+**`toronto-creator-rates/` is "Crawled - currently not indexed"** (last crawl
+2026-09-27). Earlier runs inspected only four URLs, so the drop date is
+unknown; the page still drew one impression inside this window. It is linked
+from 13 posts, so discovery is not the cause; Google crawled it and chose not
+to keep it. Four other posts have not been recrawled since mid-September
+(kpis, measure, agency-vs-marketplace, find-micro-influencers), and
+micro-vs-nano not since 2026-07-29. The three newer posts are unmerged in
+PR #24 and cannot be inspected. Inspect all sitemap URLs every run from now on.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app `/blog`
+and `/blog/<slug>` 308 to the apex blog (slashed form two hops); live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses.
+Drift unchanged: homepage description 180 characters (PR #28), 6
+`app.sixthdegree.app/login` links on the homepage (founder call), app sitemap
+lastmod dates (app PR #40).
+
+Content decision: rebuilt `toronto-creator-rates.md` instead of a new post. It
+is the only page Google dropped, it is the price page every Toronto post links
+to, and it had gone four months without a change. Added a direct answer in the
+first paragraph, a "What you pay on top of the creator's fee" section (product
+at cost, agency or platform fee with our published 10% / 12.4%, HST and the
+$30,000 threshold), and a "Quick answers" section (10,000-follower pricing,
+free product, flat fee vs commission, monthly bookings, restaurants, Toronto vs
+other cities, answered honestly as "we don't know"). Title now says
+"Influencer Rates" and "Charge", the words people search; the description
+leads with "How much". Anchor text across ten posts follows the new title. The
+closing section now points at the waitlist instead of an email address.
+
+## 2026-12-03 (window: 2026-11-03 to 2026-11-30)
+
+Totals: 110 impressions, 10 clicks, average position 7.9 (was 107 / 9 / 7.8).
+Queries: "sixth degree" 22 / 1 / 7.6 (was 21 / 0 / 7.3; first click in five
+windows); **"how to start influencer marketing" 8 / 0 / 3.1** on
+`how-to-do-influencer-marketing/` (was 6 / 0 / 2.5; fourth window running: 2,
+3, 6, 8); "how to influencer marketing for college students" and "influencer
+marketing tips for college students" 1 / 0 / 1 each on the same page; "how to
+become an influencer marketer" 1 / 0 / 15; "6 degree" 5 / 0 / 21.2; "6th
+degree" 2 / 0 / 19; other brand variants at 1. No exact (a), (b) or (c) target
+phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 66 / 10 / 7.8 (was 69 / 9 / 7.5);
+`ad-rights-rider-ugc-usage-rights/` 14 / 0 / 8.6 (flat);
+`how-to-do-influencer-marketing/` 14 / 0 / 8.5 (was 11);
+`seeding-vs-paid...` 9 / 0 / 6.2 (was 6); `/blog/` 6 / 0 / 5.3;
+`paying-influencers...` 6 / 0 / 9.2; `influencers-in-toronto/` 4 / 0 / 8;
+`micro-vs-nano-creators/` 4 / 0 / 9.2; `engagement-rate-explained/` 3 / 0 / 6;
+`toronto-creator-rates/` 1 / 0 / 9. App: `/terms` 6, `/privacy`,
+`/creator-agreement`, `/ad-rights-rider` 3 each, `/login` 1 (for "sixth
+degree", position 11). Seven posts drew zero impressions, among them the
+creator marketing pillar and the find-creators post, which between them carry
+three of the (a) targets. Canada 41 impressions and all 10 clicks; USA 24,
+India 13, UK 6. No cannibalization: every non-brand query lands on one page.
+
+URL Inspection on all 18 sitemap URLs: 17 PASS, indexed, Google canonical the
+apex (`/` crawled 2026-12-03, `/blog/` 2026-11-18).
+`toronto-creator-rates/` is still "Crawled - currently not indexed", last
+crawl 2026-09-27; the rebuild is unmerged in PR #24 so Google has nothing new
+to see. No recrawl since mid-September on kpis, measure,
+agency-vs-marketplace, find-micro-influencers, affiliate and paying; none
+since 2026-07-29 on micro-vs-nano.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app
+`/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 18 URLs, equal
+to main; every live page one self canonical, all JSON-LD parses. Drift
+unchanged: homepage description 180 characters (PR #28), 6
+`app.sixthdegree.app/login` links on the homepage (founder call), app sitemap
+lastmod dates (app PR #40).
+
+Content decision: expanded `how-to-do-creator-marketing-ugc.md`, the one
+pillar never touched since August and a zero-impression page in every window.
+No page answered "UGC creators Toronto" from the hiring side. New: "Hiring UGC
+creators in Toronto: when local matters", "What a first UGC test costs" (a
+$900 worked test on the rates post's ranges, short ad window on everything and
+extensions on the winners), and a testimonial honesty rule in the brief
+section. The Toronto pillar now links to it.

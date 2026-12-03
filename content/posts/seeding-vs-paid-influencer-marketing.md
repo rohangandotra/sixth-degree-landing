@@ -21,7 +21,7 @@ Because there's no fee, there's no guarantee. Some creators post, most don't, an
 
 A paid partnership is a transaction with terms: a fee, a brief, a deadline, and usually a right to specify what gets said and shown. You're not hoping for a post. You're buying one, on a schedule you control, from a creator whose audience size and engagement you can weigh against the price before you commit.
 
-That certainty is worth something, and it's why paid posts cost real money. [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current ranges: a nano feed post typically runs $50 to $250, a micro Reel $250 to $1,500 or more, depending on following and format. Seeding costs whatever the product costs. Paid costs that plus the creator's time and audience. "Paid" also isn't one structure: [affiliate vs. flat fee](https://sixthdegree.app/blog/affiliate-vs-flat-fee-influencer-payment/) covers the difference between a guaranteed fee and a commission on sales, which matters just as much as whether you pay at all.
+That certainty is worth something, and it's why paid posts cost real money. [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current ranges: a nano feed post typically runs $50 to $250, a micro Reel $250 to $1,500 or more, depending on following and format. Seeding costs whatever the product costs. Paid costs that plus the creator's time and audience. "Paid" also isn't one structure: [affiliate vs. flat fee](https://sixthdegree.app/blog/affiliate-vs-flat-fee-influencer-payment/) covers the difference between a guaranteed fee and a commission on sales, which matters just as much as whether you pay at all.
 
 ## The actual decision
 
@@ -49,4 +49,4 @@ One rule holds regardless of which side of the deal you're on: whatever gets agr
 
 If you're planning a first campaign and genuinely don't know where to start, a reasonable default is to put most of a small budget into a handful of paid posts you can actually plan around, and spend whatever's left on seeding a wider group to find creators worth paying next time. [How to do influencer marketing: a small business guide](https://sixthdegree.app/blog/how-to-do-influencer-marketing/) walks through the rest of that first campaign, from setting a goal through paying safely.
 
-We're building Sixth Degree around the paid side of this, with verified creators, visible rates, and escrow-held payment, because that's the half of the equation that actually needs structure. We're in private beta, opening Fall 2026. Join the waitlist below for first access.
+We're building Sixth Degree around the paid side of this, with verified creators, visible rates, and escrow-held payment, because that's the half of the equation that actually needs structure. We're in private beta, onboarding our first campaigns by invite. Join the waitlist below for first access.

@@ -1,9 +1,9 @@
 ---
 title: "How to Do Influencer Marketing: A Small Business Guide"
-description: "A step-by-step guide to running your first influencer marketing campaign: setting a goal, sizing creators, writing a brief, and paying safely."
+description: "How to start influencer marketing as a small business: set a goal and budget, pick creators, brief them, pay safely. With a four-week first campaign plan."
 target_query: "how to do influencer marketing"
 date: 2026-08-10
-modified: 2026-09-24
+modified: 2026-11-23
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -29,7 +29,7 @@ Work backward from what you can spend, not forward from an account you like. A s
 
 The broad tiers worth knowing: **nano creators** (roughly 1,000 to 10,000 followers) and **micro creators** (roughly 10,000 to 100,000) are where most small business budgets land well. Larger accounts charge for reach that often extends far outside the city or niche you're actually selling to. If you want the fuller breakdown of which tier fits which goal, with a worked example, see [Micro vs nano creators: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) The logic in that post holds for any city, not just Toronto.
 
-If you're specifically budgeting in Canadian dollars for a Toronto campaign, [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current rate table and two worked budgets, from $600 to $2,500.
+If you're specifically budgeting in Canadian dollars for a Toronto campaign, [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current rate table and two worked budgets, from $600 to $2,500.
 
 ## Find creators who fit, not just ones who look right
 
@@ -61,6 +61,22 @@ Likes and views feel like results and prove almost nothing about whether the cam
 
 Be honest about what each source tells you, too. A creator's own screenshot of their reach is useful context, not proof of a sale. A code redeemed at your register is proof of a sale. Keep those two categories separate in your head, and you'll make better decisions about which creators to rebook.
 
+## How to start influencer marketing: a first campaign in four weeks
+
+Everything above is the full plan. If you have never paid a creator and want to know what to do on Monday, this is the order we would do it in. It fits in a month, and it is built to teach you something even if the sales don't show up.
+
+**Before week one: check you're ready.** Two things have to be true. Your product has to hold up when a stranger tries it, because a creator's post sends you people with no patience for a bad first visit. And you need somewhere to send them: a booking page, a product page, or a front door with regular hours. If either is shaky, fix that first. A campaign won't fix it for you.
+
+**Week one: goal, budget, tracking.** Pick the one goal from the top of this guide. Set a total you can lose without it hurting. The smaller worked budget in our [Toronto rate guide](https://sixthdegree.app/blog/toronto-creator-rates/) is $600 spread across several nano creators, and that is a fair floor for a paid test. Then set up the proof before anyone posts: one promo code or one tracked link per creator. Tracking added after a post goes live measures nothing.
+
+**Week two: shortlist six, message four.** Some of the people you message won't reply and some won't fit, so start with more names than you need. Aim to sign two or three. One creator gives you one result and no way to tell whether it came from the creator or the offer. Two or three give you a comparison, and the comparison is what a first campaign is really buying.
+
+**Week three: brief, agree, pay.** Send the short brief. Settle the fee and the usage rights in writing, in the same thread. Agree on a posting window of a few days instead of one exact hour, since creators plan their own feeds.
+
+**Week four: posts go live, then wait.** Check that each post carries its disclosure and its code or link. Then leave it alone for two weeks. A post about a restaurant gets saved on a Tuesday and acted on three Saturdays later. Judging on day two means judging on a fraction of the result.
+
+**After: one decision per creator.** Line the creators up by cost per result on the goal you picked. Rebook the best one with a slightly bigger ask. Drop the worst. For anyone in the middle, change a single thing, usually the offer, and test again. The second round is where the channel starts to pay, because by then you are spending on evidence instead of a guess.
+
 ## The mistakes that eat a first campaign's budget
 
 **Chasing follower count instead of the goal you set in step one.** A 200,000-follower account is often the wrong buy for a single-location business with a $500 budget, regardless of how good the content looks.
@@ -69,10 +85,10 @@ Be honest about what each source tells you, too. A creator's own screenshot of t
 
 **Paying based on trust alone.** This isn't a comment on creators as a group. It's a comment on unstructured payment, which fails in both directions, at real financial cost, often enough that it's worth building a habit around escrow or a written agreement instead of hoping this time is fine.
 
-**Treating one post as the whole strategy.** A single post from a single creator is a data point, not a campaign. The businesses that get real value run several smaller collaborations, see what actually moves people, and put more budget behind the creators who worked.
+**Treating one post as the whole strategy.** A single post from a single creator is a data point, not a campaign. The businesses that get real value run several smaller collaborations, see what actually moves people, and put more budget behind the creators who worked. When a few of them keep working, [an ambassador program](https://sixthdegree.app/blog/influencer-ambassador-program-canada/) turns those one-offs into a schedule.
 
 ## Where Sixth Degree fits
 
 We built Sixth Degree around this exact plan: every creator is verified by a human before they can take a paid collaboration, rates are visible upfront instead of negotiated blind, usage rights are explicit through the Ad Rights Rider, and payment sits in escrow until the work is confirmed live. Toronto first, expanding across Canada from there.
 
-We're in private beta, opening Fall 2026, so the marketplace isn't public yet. If you want to run your first campaign this way when it opens, join the waitlist below, or email [hello@sixthdegree.app](mailto:hello@sixthdegree.app) with what you're trying to sell and we'll tell you honestly whether a first campaign makes sense yet.
+We're in private beta, onboarding our first campaigns by invite, so the marketplace isn't public yet. If you want to run your first campaign this way when it opens, join the waitlist below, or email [hello@sixthdegree.app](mailto:hello@sixthdegree.app) with what you're trying to sell and we'll tell you honestly whether a first campaign makes sense yet.
