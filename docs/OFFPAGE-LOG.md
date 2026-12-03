@@ -284,3 +284,11 @@ Found by web search; pages were not opened, so check each one before sending.
 - **TABIA, Toronto Association of Business Improvement Areas** (toronto-bia.com) - the umbrella body for the city's BIAs, whose members are the neighbourhood shops and restaurants the rates post is written for. Offer the rates page as a member resource for a BIA newsletter.
 - **DMZ "Oh Canada" tech directory** (dmz.torontomu.ca/oh-canada-directory) - Toronto Metropolitan University's directory of Canadian-built tech companies. Ask whether it takes submissions and send the listing.
 - **Web Hosting Canada blog, Write for Us** (whc.ca) - Canadian host whose blog invites small business owners and entrepreneurs to contribute. Pitch "what a first creator campaign costs a Canadian small business".
+
+## Suggested 2026-12-03
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Founded in Canada** (tally.so/r/w5VM6b) - a national directory of Canadian-founded organizations taking listings through a form ahead of launch. Fee unknown; check before submitting.
+- **Ontario Business Podcast** (Apple Podcasts id1830838661; guest form tally.so/r/obDvDM) - a show for Ontario business owners with an open guest application. The two listings name different hosts, so confirm who runs it first.
+- **ORHMA, Ontario Restaurant Hotel & Motel Association** (orhma.com, info@orhma.com) - about 4,000 hospitality members, the audience for the food influencer post. No contributor program found; a direct note offering a member resource.

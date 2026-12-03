@@ -367,3 +367,21 @@ methods.
   the next move is merging its unique parts into the Toronto pillar and
   redirecting, not a third rewrite.
 - PR #24 now holds three unpublished posts and four expansions of live pages.
+
+## 2026-12-03 update
+
+- `how-to-do-creator-marketing-ugc.md` expanded (the run's piece, not a new
+  post): "Hiring UGC creators in Toronto: when local matters" (when a shipped
+  product does not need a local creator, when a storefront does, the bio
+  search), "What a first UGC test costs" (replaces "Buy in batches"; a $900
+  worked test from the rates post's ranges, 30 days of ad rights on all six
+  clips, extend the winners), and one rule on genuine testimonials. The
+  description now carries "UGC creators in Toronto". The UGC figures mirror
+  `toronto-creator-rates.md`; change both together. `influencers-in-toronto.md`
+  links to it from the cost section.
+- All three pillars and the rates post have now had a second pass. Next
+  candidates for a refresh, by evidence: `micro-vs-nano-creators.md` (no
+  recrawl since July) and `find-micro-influencers-ugc-toronto.md` (zero
+  impressions, owns "find creators Toronto").
+- PR #24 now holds three unpublished posts and five expansions of live pages.
+  Nothing in it can rank until it merges.

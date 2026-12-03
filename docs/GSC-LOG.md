@@ -1379,3 +1379,51 @@ other cities, answered honestly as "we don't know"). Title now says
 "Influencer Rates" and "Charge", the words people search; the description
 leads with "How much". Anchor text across ten posts follows the new title. The
 closing section now points at the waitlist instead of an email address.
+
+## 2026-12-03 (window: 2026-11-03 to 2026-11-30)
+
+Totals: 110 impressions, 10 clicks, average position 7.9 (was 107 / 9 / 7.8).
+Queries: "sixth degree" 22 / 1 / 7.6 (was 21 / 0 / 7.3; first click in five
+windows); **"how to start influencer marketing" 8 / 0 / 3.1** on
+`how-to-do-influencer-marketing/` (was 6 / 0 / 2.5; fourth window running: 2,
+3, 6, 8); "how to influencer marketing for college students" and "influencer
+marketing tips for college students" 1 / 0 / 1 each on the same page; "how to
+become an influencer marketer" 1 / 0 / 15; "6 degree" 5 / 0 / 21.2; "6th
+degree" 2 / 0 / 19; other brand variants at 1. No exact (a), (b) or (c) target
+phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 66 / 10 / 7.8 (was 69 / 9 / 7.5);
+`ad-rights-rider-ugc-usage-rights/` 14 / 0 / 8.6 (flat);
+`how-to-do-influencer-marketing/` 14 / 0 / 8.5 (was 11);
+`seeding-vs-paid...` 9 / 0 / 6.2 (was 6); `/blog/` 6 / 0 / 5.3;
+`paying-influencers...` 6 / 0 / 9.2; `influencers-in-toronto/` 4 / 0 / 8;
+`micro-vs-nano-creators/` 4 / 0 / 9.2; `engagement-rate-explained/` 3 / 0 / 6;
+`toronto-creator-rates/` 1 / 0 / 9. App: `/terms` 6, `/privacy`,
+`/creator-agreement`, `/ad-rights-rider` 3 each, `/login` 1 (for "sixth
+degree", position 11). Seven posts drew zero impressions, among them the
+creator marketing pillar and the find-creators post, which between them carry
+three of the (a) targets. Canada 41 impressions and all 10 clicks; USA 24,
+India 13, UK 6. No cannibalization: every non-brand query lands on one page.
+
+URL Inspection on all 18 sitemap URLs: 17 PASS, indexed, Google canonical the
+apex (`/` crawled 2026-12-03, `/blog/` 2026-11-18).
+`toronto-creator-rates/` is still "Crawled - currently not indexed", last
+crawl 2026-09-27; the rebuild is unmerged in PR #24 so Google has nothing new
+to see. No recrawl since mid-September on kpis, measure,
+agency-vs-marketplace, find-micro-influencers, affiliate and paying; none
+since 2026-07-29 on micro-vs-nano.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app
+`/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 18 URLs, equal
+to main; every live page one self canonical, all JSON-LD parses. Drift
+unchanged: homepage description 180 characters (PR #28), 6
+`app.sixthdegree.app/login` links on the homepage (founder call), app sitemap
+lastmod dates (app PR #40).
+
+Content decision: expanded `how-to-do-creator-marketing-ugc.md`, the one
+pillar never touched since August and a zero-impression page in every window.
+No page answered "UGC creators Toronto" from the hiring side. New: "Hiring UGC
+creators in Toronto: when local matters", "What a first UGC test costs" (a
+$900 worked test on the rates post's ranges, short ad window on everything and
+extensions on the winners), and a testimonial honesty rule in the brief
+section. The Toronto pillar now links to it.
