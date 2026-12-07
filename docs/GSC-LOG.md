@@ -1427,3 +1427,64 @@ creators in Toronto: when local matters", "What a first UGC test costs" (a
 $900 worked test on the rates post's ranges, short ad window on everything and
 extensions on the winners), and a testimonial honesty rule in the brief
 section. The Toronto pillar now links to it.
+
+## 2026-12-07 (window: 2026-11-07 to 2026-12-04)
+
+Totals: 136 impressions, 12 clicks, average position 8.8 (was 110 / 10 / 7.9).
+Queries: "sixth degree" 25 / 2 / 9.3 (was 22 / 1 / 7.6); **"how to start
+influencer marketing" 14 / 0 / 2.9** on `how-to-do-influencer-marketing/` (was
+8 / 0 / 3.1; fifth window running: 2, 3, 6, 8, 14, still no click); the same
+page also drew "how to influencer marketing for college students" 3 / 0 / 3,
+"influencer marketing tips for college students" 2 / 0 / 4, "for beginners"
+1 / 0 / 1, "for students" 1 / 0 / 1, "influencer marketing program" 2 / 0 / 25
+and "how to become an influencer marketer" 1 / 0 / 15; "influencer programs"
+1 / 0 / 18 on `/blog/` (the ambassador post that answers it is unmerged);
+"6 degree" 4 / 0 / 24.5; "6th degree" 2 / 0 / 19; other brand variants at 1.
+No exact (a), (b) or (c) target phrase has impressions; rows stay at zero and
+visible.
+
+Pages (impressions / clicks / position): `/` 71 / 11 / 7.7 (was 66 / 10 / 7.8);
+`how-to-do-influencer-marketing/` 29 / 0 / 7.4 (was 14; doubled, now the top
+blog page); `ad-rights-rider-ugc-usage-rights/` 15 / 0 / 9.1;
+`/blog/` 10 / 0 / 15.5; `seeding-vs-paid...` 9 / 0 / 6.2;
+`paying-influencers...` 7 / 0 / 9.1; **`influencers-in-toronto/` 4 / 1 / 10.2
+(first click on any blog post)**; `micro-vs-nano-creators/` 4 / 0 / 9.2;
+`engagement-rate-explained/` 3 / 0 / 6. App: `/terms` 7, `/privacy`,
+`/creator-agreement`, `/ad-rights-rider` 3 each, `/login` 2 (for "sixth
+degree"). Eight posts drew zero impressions, among them the creator marketing
+pillar, the find-creators post and the rates post (not indexed). Canada 50
+impressions and all 12 clicks. No cannibalization: every non-brand query lands
+on one page.
+
+CTR: the influencer marketing pillar is the one real problem, 29 impressions
+and no click with its main query at position 2.9. The live title and
+description do not say "start"; the version in PR #24 puts "how to start" in
+the description and adds the four-week section. Merge before rewriting again.
+
+URL Inspection on all 18 sitemap URLs: 17 PASS, indexed, Google canonical the
+apex (`/` crawled 2026-12-05, `/blog/` 2026-11-18). Google recrawled
+`measure...` (2026-12-06) and `agency-vs-marketplace...` (2026-12-04) for the
+first time since September. `toronto-creator-rates/` is still "Crawled -
+currently not indexed", last crawl 2026-09-27. No recrawl since mid-September
+on kpis, find-micro-influencers, affiliate and paying. `micro-vs-nano` was not
+re-inspected this run.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app
+`/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 18 URLs, equal
+to main; every live page one self canonical, all JSON-LD parses. Drift
+unchanged: homepage description 180 characters (PR #28), 6
+`app.sixthdegree.app/login` links on the homepage (founder call), app sitemap
+lastmod dates (app PR #40). No new safe fixes.
+
+Content decision: expanded `find-micro-influencers-ugc-toronto.md`, named as
+the next refresh candidate on 2026-12-03. It owns "find creators Toronto",
+"hire influencers Toronto" and "micro influencers Toronto", has never drawn
+an impression, and Google last crawled it on 2026-09-14. New: a direct answer
+in the first paragraph, two search methods (Instagram's similar-accounts row,
+a `site:` Google search of bios), "Keep a list while you search" (fifteen
+rows, vet to six, message four, sign two or three, matching the pillar's
+four-week plan), "A first message you can copy" (a full sample DM priced
+inside the rates post's nano ranges, the UGC variant, one follow-up), "When
+they say yes" and "Quick answers". The closing section points at the waitlist
+instead of an email address. Existing sections were tightened to hold the post
+near 1,550 words.

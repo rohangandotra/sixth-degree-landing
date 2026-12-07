@@ -292,3 +292,11 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Founded in Canada** (tally.so/r/w5VM6b) - a national directory of Canadian-founded organizations taking listings through a form ahead of launch. Fee unknown; check before submitting.
 - **Ontario Business Podcast** (Apple Podcasts id1830838661; guest form tally.so/r/obDvDM) - a show for Ontario business owners with an open guest application. The two listings name different hosts, so confirm who runs it first.
 - **ORHMA, Ontario Restaurant Hotel & Motel Association** (orhma.com, info@orhma.com) - about 4,000 hospitality members, the audience for the food influencer post. No contributor program found; a direct note offering a member resource.
+
+## Suggested 2026-12-07
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Startup Canada Podcast** (startupcan.ca/podcasts) - national weekly founder podcast with a guest interest form on its site. Pitch: two Toronto founders building a human-verified creator marketplace, and what verifying creators by hand taught them.
+- **Who Are These Startups** (Apple Podcasts id1610578048) - Toronto-area show running short interviews with Canadian founders. No guest form found; a direct note to the host.
+- **Alignable Toronto neighbourhood communities** (alignable.com, e.g. /beaches-east-york-toronto-on) - local business owner networks with a weekly community newsletter per neighbourhood. A free business profile is a founder action; the audience is the single-location owners the Toronto posts are written for.

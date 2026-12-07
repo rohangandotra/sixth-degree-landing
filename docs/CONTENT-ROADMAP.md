@@ -385,3 +385,21 @@ methods.
   impressions, owns "find creators Toronto").
 - PR #24 now holds three unpublished posts and five expansions of live pages.
   Nothing in it can rank until it merges.
+
+## 2026-12-07 update
+
+- `find-micro-influencers-ugc-toronto.md` expanded (the run's piece, not a new
+  post): a direct answer up top, two more search methods (Instagram's
+  similar-accounts row, a `site:` Google search), "Keep a list while you
+  search", "A first message you can copy" (a full sample DM, the UGC variant,
+  one follow-up), "When they say yes" and "Quick answers". The sample DM's
+  budget ($150 to $300 for a nano Reel plus Story set) sits inside
+  `toronto-creator-rates.md`; change both together. The rates post still owns
+  "how to ask for a quote" as a principle; this post owns the copyable message.
+- Remaining refresh candidate by evidence: `micro-vs-nano-creators.md` (no
+  recrawl since July). After that every live page has had a second pass, and
+  the next run should prefer skipping over a third pass until PR #24 merges.
+- "how to start influencer marketing" has grown five windows running to 14
+  impressions at position 2.9 with no click. The fix (description, four-week
+  section) is in PR #24. Do not rewrite the pillar again before it is live.
+- PR #24 now holds three unpublished posts and six expansions of live pages.
