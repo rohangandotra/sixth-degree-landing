@@ -11,7 +11,7 @@ Search "Toronto influencers" and you get agency roundups full of six-figure-foll
 
 ## Two different things you might be looking for
 
-An **influencer** posts to their own audience: you're paying for reach and endorsement. A **UGC creator** shoots content for your channels and never posts it themselves: you're paying for production. Hire an influencer for pure production and you waste their audience. Hire a UGC creator expecting reach and you get none. If you haven't picked a size yet, [Micro vs nano creators: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) covers the tradeoff. This post is about the search, for either type. Once you know you want UGC, [How to do creator marketing: a UGC guide for brands](https://sixthdegree.app/blog/how-to-do-creator-marketing-ugc/) covers briefing, usage rights, and pricing it right.
+An **influencer** posts to their own audience: you're paying for reach and endorsement. A **UGC creator** shoots content for your channels and never posts it themselves: you're paying for production. Hire an influencer for pure production and you waste their audience. Hire a UGC creator expecting reach and you get none. If you haven't picked a size yet, [Micro vs nano influencers: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) covers the tradeoff. This post is about the search, for either type. Once you know you want UGC, [How to do creator marketing: a UGC guide for brands](https://sixthdegree.app/blog/how-to-do-creator-marketing-ugc/) covers briefing, usage rights, and pricing it right.
 
 ## Where to search
 

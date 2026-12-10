@@ -1488,3 +1488,61 @@ inside the rates post's nano ranges, the UGC variant, one follow-up), "When
 they say yes" and "Quick answers". The closing section points at the waitlist
 instead of an email address. Existing sections were tightened to hold the post
 near 1,550 words.
+
+## 2026-12-10 (window: 2026-11-10 to 2026-12-07)
+
+Totals: 156 impressions, 14 clicks, average position 8.5 (was 136 / 12 / 8.8).
+Queries: "sixth degree" 26 / 2 / 11.3 (was 25 / 2 / 9.3); **"how to start
+influencer marketing" 24 / 0 / 3.1** on `how-to-do-influencer-marketing/` (was
+14 / 0 / 2.9; sixth window running: 2, 3, 6, 8, 14, 24, still no click on the
+query itself); the same page also drew "how to influencer marketing for
+college students" 4 / 0 / 2.5, "influencer marketing tips for college
+students" 2 / 0 / 4, "for beginners", "for students" and "for graduate
+students" 1 / 0 / 1 each, "influencer marketing program" 2 / 0 / 25 and "how
+to become an influencer marketer" 1 / 0 / 15; "influencer programs" 1 / 0 / 18
+on `/blog/` (the ambassador post that answers it is unmerged); "6 degree"
+3 / 0 / 32; "6th degree" 2 / 0 / 19; other brand variants at 1. No exact (a),
+(b) or (c) target phrase has impressions; rows stay at zero and visible.
+
+Pages (impressions / clicks / position): `/` 75 / 12 / 7.8 (was 71 / 11 / 7.7);
+**`how-to-do-influencer-marketing/` 43 / 1 / 5.9 (was 29 / 0 / 7.4; its first
+click, from a query Google did not report)**;
+`ad-rights-rider-ugc-usage-rights/` 15 / 0 / 9.1 (flat); `/blog/` 11 / 0 / 15.1;
+`seeding-vs-paid...` 9 / 0 / 6.2; `paying-influencers...` 5 / 0 / 9.6;
+`influencers-in-toronto/` 4 / 1 / 10.2; `micro-vs-nano-creators/` 4 / 0 / 9.2;
+`engagement-rate-explained/` 3 / 0 / 6; five posts at 1 impression each
+(brand-deals, kpis, brief, creator marketing pillar, agency-vs-marketplace).
+App: `/terms` 9, `/privacy`, `/creator-agreement`, `/ad-rights-rider` 3 each,
+`/login` 2 (for "sixth degree"). Canada 52 impressions and 13 of 14 clicks;
+USA 33 and 1 click; Pakistan 13 and India 12 (the student queries). No
+cannibalization: every non-brand query lands on one page.
+
+CTR: unchanged diagnosis. The influencer marketing pillar's main query sits at
+position 3.1 with 24 impressions and no click; the live description does not
+say "start". The fix is in PR #24. Do not rewrite again before it is live.
+
+URL Inspection on all 18 sitemap URLs: 16 PASS, indexed, Google canonical the
+apex (`/` crawled 2026-12-05, `/blog/` 2026-11-18). **Two pages are now
+"Crawled - currently not indexed": `toronto-creator-rates/` (last crawl
+2026-09-27) and, new this run, `micro-vs-nano-creators/` (last crawl
+2026-07-29; it was not inspected on 2026-12-07, so the drop happened at some
+point after 2026-12-03).** They are the two oldest posts on the site and
+neither has changed on the live site since August. Still no recrawl since
+September on kpis, find-micro-influencers, affiliate and paying.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post); app
+`/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 18 URLs, equal
+to main; every live page one self canonical, all JSON-LD parses, no em dashes.
+Drift unchanged: homepage description 180 characters (PR #28), 6
+`app.sixthdegree.app/login` links on the homepage (founder call), app sitemap
+lastmod dates (app PR #40). No new safe fixes.
+
+Content decision: rebuilt `micro-vs-nano-creators.md`, the last page without a
+second pass and now the second one Google has dropped. New: a direct answer in
+the first paragraph, "$1,000 spent both ways" (a side by side table of six
+nano creators against one micro creator, fees inside the rates post's ranges),
+"Can't decide? Split the first budget" (a $500 / $500 test with a promo code
+per creator), and "Quick answers". Retitled "Micro vs nano influencers: which
+fits a Toronto brand?" (the query says influencers, the old title said
+creators); anchor text in seven posts follows. The closing section points at
+the waitlist instead of an email address. About 1,560 words.

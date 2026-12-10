@@ -28,7 +28,7 @@ Always use the average. A single viral post skews the per-post number in a way t
 
 ## What counts as good, by tier
 
-Commonly cited industry benchmarks put nano accounts (roughly 1,000 to 10,000 followers) around 4% to 8% engagement. Micro accounts (roughly 10,000 to 100,000) tend to run 1% to 2%. Treat these as rough ranges, not physics: they shift by platform, by format, and by year, and nobody publishes an audited number for the Toronto market specifically. We cover the same ranges in [Micro vs nano creators: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/), which walks through why the pattern holds.
+Commonly cited industry benchmarks put nano accounts (roughly 1,000 to 10,000 followers) around 4% to 8% engagement. Micro accounts (roughly 10,000 to 100,000) tend to run 1% to 2%. Treat these as rough ranges, not physics: they shift by platform, by format, and by year, and nobody publishes an audited number for the Toronto market specifically. We cover the same ranges in [Micro vs nano influencers: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/), which walks through why the pattern holds.
 
 The direction is consistent even where the exact numbers move: smaller accounts skew toward people who know the creator, or know someone who does. Bigger accounts skew toward strangers who followed a clip that traveled once. Strangers scroll past. Neighbours comment.
 

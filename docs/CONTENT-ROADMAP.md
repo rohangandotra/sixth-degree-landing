@@ -403,3 +403,21 @@ methods.
   impressions at position 2.9 with no click. The fix (description, four-week
   section) is in PR #24. Do not rewrite the pillar again before it is live.
 - PR #24 now holds three unpublished posts and six expansions of live pages.
+
+## 2026-12-10 update
+
+- `micro-vs-nano-creators.md` rebuilt (the run's piece, not a new post) after
+  URL Inspection showed it "Crawled - currently not indexed", the second page
+  Google has dropped. New: a direct answer up top, "$1,000 spent both ways"
+  (table: six nano creators at about $160 against one micro at about $1,000,
+  one reel plus one story set each), "Can't decide? Split the first budget",
+  and "Quick answers". Retitled with "influencers". The fees mirror
+  `toronto-creator-rates.md`; change both together.
+- Every live page has now had a second pass. Until PR #24 merges, the next
+  runs should log data and skip the content step: Google cannot see any of
+  it, and a third pass on unpublished drafts adds nothing.
+- After PR #24 merges, use "Request indexing" in Search Console on both
+  dropped posts (rates and micro-vs-nano). If either is still not indexed
+  four weeks later, fold its unique parts into the Toronto pillar and
+  redirect.
+- PR #24 now holds three unpublished posts and seven expansions of live pages.

@@ -13,7 +13,7 @@ author: "Rohan Gandotra, co-founder of Sixth Degree"
 
 "Influencer" covers everyone from a 2,000-follower home cook to a national brand ambassador with a talent agent. For most local businesses, the useful range sits at the smaller end: **nano creators** (roughly 1,000 to 10,000 followers) and **micro creators** (roughly 10,000 to 100,000). Both post to audiences that are still mostly real people who chose to follow a person, not a brand, which is the entire reason their recommendation carries weight. Above that tier you're usually paying for reach outside Toronto, which is wasted spend if your business is a single storefront.
 
-If you're not sure which of the two fits your goal, [Micro vs nano creators: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) walks through the tradeoff with a worked $1,000 budget.
+If you're not sure which of the two fits your goal, [Micro vs nano influencers: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) walks through the tradeoff with a worked $1,000 budget.
 
 ## Where to find them
 

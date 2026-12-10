@@ -37,7 +37,7 @@ Three questions settle it faster than any framework.
 
 The strongest use of seeding isn't as a cheaper substitute for paid, it's as a filter that makes paid spending smarter. Send product to twenty or thirty creators who fit your niche and city with zero expectation attached. Track who posts, how they talk about it, and whether their audience responds. The three or four who post something genuinely good, unprompted, are the creators worth paying next. You've bought a real signal about fit before spending a dollar on a fee, and you're not guessing which relationship to formalize.
 
-This is also the honest read on the "we only do gifting" model some brands lean on permanently: it's a legitimate strategy for products people are already excited about, and a slow-motion budget leak for products that need a real push to get talked about. [Micro vs nano creators: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) covers a version of this same tradeoff for a brand with about $1,000 to spend, splitting a mixed batch of seeding and paid posts by tier.
+This is also the honest read on the "we only do gifting" model some brands lean on permanently: it's a legitimate strategy for products people are already excited about, and a slow-motion budget leak for products that need a real push to get talked about. [Micro vs nano influencers: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) covers a version of this same tradeoff for a brand with about $1,000 to spend, splitting a mixed batch of seeding and paid posts by tier.
 
 ## What this looks like from the creator's side
 

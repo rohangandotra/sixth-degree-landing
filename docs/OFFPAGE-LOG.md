@@ -300,3 +300,11 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Startup Canada Podcast** (startupcan.ca/podcasts) - national weekly founder podcast with a guest interest form on its site. Pitch: two Toronto founders building a human-verified creator marketplace, and what verifying creators by hand taught them.
 - **Who Are These Startups** (Apple Podcasts id1610578048) - Toronto-area show running short interviews with Canadian founders. No guest form found; a direct note to the host.
 - **Alignable Toronto neighbourhood communities** (alignable.com, e.g. /beaches-east-york-toronto-on) - local business owner networks with a weekly community newsletter per neighbourhood. A free business profile is a founder action; the audience is the single-location owners the Toronto posts are written for.
+
+## Suggested 2026-12-10
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Food Bloggers of Canada, Write for FBC** (foodbloggersofcanada.com/about-fbc/contribute, hello@foodbloggersofcanada.com) - national community of Canadian food creators that takes pitched articles. Creator-side reach: pitch a piece on what a restaurant collaboration should pay and what to get in writing.
+- **MENU Magazine** (menumag.ca, published by Restaurants Canada) - the national foodservice trade magazine, with a social media strategy section. No contributor page found; a direct note to the editor offering the restaurant influencer guide as an operator how-to.
+- **Wellfound** (wellfound.com) - free startup profile, listed under Canada and Toronto. A founder creates it; the profile links to the site.
