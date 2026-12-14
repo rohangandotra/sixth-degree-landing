@@ -308,3 +308,10 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Food Bloggers of Canada, Write for FBC** (foodbloggersofcanada.com/about-fbc/contribute, hello@foodbloggersofcanada.com) - national community of Canadian food creators that takes pitched articles. Creator-side reach: pitch a piece on what a restaurant collaboration should pay and what to get in writing.
 - **MENU Magazine** (menumag.ca, published by Restaurants Canada) - the national foodservice trade magazine, with a social media strategy section. No contributor page found; a direct note to the editor offering the restaurant influencer guide as an operator how-to.
 - **Wellfound** (wellfound.com) - free startup profile, listed under Canada and Toronto. A founder creates it; the profile links to the site.
+
+## Suggested 2026-12-14
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Source of Sources (SOS)** (sourceofsources.com) - free journalist query emails from the founder of HARO, up to three a day; a founder signs up as a source and replies to queries on influencer marketing, small business marketing or the creator economy. Different list from Qwoted, Featured and SourceBottle.
+- **Toronto Guardian, "Homegrown Business"** (torontoguardian.com/tag/homegrown-business) - a running Q&A series profiling Toronto founders, last seen November 2025. No submission page found; a direct note to the editor through the site's contact page.

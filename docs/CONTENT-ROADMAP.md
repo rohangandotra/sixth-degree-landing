@@ -421,3 +421,14 @@ methods.
   four weeks later, fold its unique parts into the Toronto pillar and
   redirect.
 - PR #24 now holds three unpublished posts and seven expansions of live pages.
+
+## 2026-12-14 update
+
+- Content step skipped, as the 2026-12-10 note said it should be. PR #24 is
+  still open and nothing changed on the live blog.
+- "how to start influencer marketing" reached 40 impressions at position 3.2
+  with no click (seventh window of growth). When PR #24 merges, watch this
+  query first: if it still draws no click two windows after the new
+  description is live, test a title that leads with "How to Start".
+- The pillar also draws student queries ("for college students", "for
+  graduate students"). Do not write for them.
