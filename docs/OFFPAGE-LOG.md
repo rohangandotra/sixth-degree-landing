@@ -315,3 +315,13 @@ Found by web search; pages were not opened, so check each one before sending.
 
 - **Source of Sources (SOS)** (sourceofsources.com) - free journalist query emails from the founder of HARO, up to three a day; a founder signs up as a source and replies to queries on influencer marketing, small business marketing or the creator economy. Different list from Qwoted, Featured and SourceBottle.
 - **Toronto Guardian, "Homegrown Business"** (torontoguardian.com/tag/homegrown-business) - a running Q&A series profiling Toronto founders, last seen November 2025. No submission page found; a direct note to the editor through the site's contact page.
+
+## Suggested 2026-12-17
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Retail Insider** (retail-insider.com, insider@retail-insider.com) - Toronto-based national retail trade publication read by store owners and retail marketers. No current contributor page found (the "looking for writers" post is from 2013), so a direct note to the editor offering an operator how-to on what a first local creator campaign costs an independent shop.
+- **Growth List, Toronto startups** (growthlist.co/toronto-startups) - a list of Toronto startups that says it adds new companies weekly. No submission form confirmed; a short note asking to be added.
+- **Digital First Canada** (found through michaelgeist.ca/podcast/episode-108-scott-benzie-on-how-bill-c-10-ignored-canadas-thriving-digital-first-creators; site address not confirmed) - advocacy group for Canadian creators on open platforms, run by the Buffer Festival team. Creator-side reach: offer the brand-deal and usage-rights guides as free creator resources once PR #24 is live.
+
+Checked and not suggested: SaaSHub (guides say it rejects pre-launch and waitlist pages; revisit at launch), Ottawa Business Journal guest blogs (Ottawa experts only).

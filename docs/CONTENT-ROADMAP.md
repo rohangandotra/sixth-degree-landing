@@ -432,3 +432,12 @@ methods.
   description is live, test a title that leads with "How to Start".
 - The pillar also draws student queries ("for college students", "for
   graduate students"). Do not write for them.
+
+## 2026-12-17 update
+
+- Content step skipped again, for the same reason. PR #24 is still open and
+  the live blog has not changed since September.
+- "how to start influencer marketing" reached 46 impressions, but its position
+  slipped from 3.2 to 3.6, the first backward step in eight windows. The page
+  Google is ranking is the August version. Merging PR #24 is the fix.
+- No new query appeared this window, so there is no new topic to queue.

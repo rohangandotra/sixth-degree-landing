@@ -1605,3 +1605,61 @@ Content decision: skipped, per the 2026-12-10 roadmap note. Every live page
 has had a second pass and all of it is unpublished in PR #24 (open since
 2026-09-28). The student queries on the pillar ("for college students") are
 not buyers and do not justify a page.
+
+## 2026-12-17 (window: 2026-11-20 to 2026-12-17)
+
+Totals: 187 impressions, 14 clicks, average position 8.9 (was 180 / 15 / 9.1).
+Queries: **"how to start influencer marketing" 46 / 0 / 3.6** on
+`how-to-do-influencer-marketing/` (was 40 / 0 / 3.2; eighth window of growth:
+2, 3, 6, 8, 14, 24, 40, 46, still no click on the query itself, and the
+position slipped for the first time); "sixth degree" 23 / 2 / 11.3 (was
+21 / 2 / 12.4); the pillar also drew "how to influencer marketing for college
+students" 4 / 0 / 2.5, "influencer marketing tips for college students"
+3 / 0 / 5.3, "for beginners", "for students" and "for graduate students"
+1 / 0 / 1 each, "influencer marketing program" 3 / 0 / 25.7 and "how to
+become an influencer marketer" 3 / 0 / 29; "influencer programs" 1 / 0 / 18 on
+`/blog/` (the ambassador post that answers it is unmerged); "6 degree"
+3 / 0 / 32; "it's not a scam ?" 2 / 0 / 1 on the homepage; other brand
+variants at 1 or 2. No exact (a), (b) or (c) target phrase has impressions;
+rows stay at zero and visible. No new query appeared this window.
+
+Pages (impressions / clicks / position): `/` 72 / 12 / 9.8 (was 72 / 13 / 9.7);
+**`how-to-do-influencer-marketing/` 68 / 1 / 6.1 (was 62 / 1 / 6.6)**;
+`ad-rights-rider-ugc-usage-rights/` 18 / 0 / 9.4 (was 15 / 0 / 9.5);
+`/blog/` 10 / 0 / 16.9; `seeding-vs-paid...` 7 / 0 / 5.6;
+`paying-influencers...` 4 / 0 / 8.2; `engagement-rate-explained/` 3 / 0 / 4.7;
+`influencers-in-toronto/` 2 / 1 / 14; six posts at 1 impression each
+(brand-deals, kpis, brief, creator marketing pillar, agency-vs-marketplace,
+micro-vs-nano). Zero impressions: find-micro-influencers, affiliate, measure,
+rates (not indexed). App: `/terms` 6, `/login` 2 (for "sixth degree"). Canada
+58 impressions and 13 of 14 clicks; USA 40 and 1 click; India 16 and Pakistan
+14 (the student queries). Cannibalization: none on non-brand queries; the
+brand query spreads over `/`, three homepage anchors, `/blog/`, app `/login`
+and app `/terms`, which is normal sitelink behaviour.
+
+CTR: unchanged diagnosis. The influencer marketing pillar's main query has 46
+impressions at position 3.6 and no click; the live description does not say
+"start". The fix has sat in PR #24 since 2026-11-23. Keyword gaps: none new.
+Every non-brand query with impressions lands on a page written for it, except
+"influencer programs", whose page is in PR #24.
+
+URL Inspection on all 18 sitemap URLs: 16 PASS, indexed, Google canonical the
+apex (`/` recrawled 2026-12-12, `/blog/` 2026-11-18; the measure post
+recrawled 2026-12-06 and agency-vs-marketplace 2026-12-04). Still "Crawled -
+currently not indexed": `toronto-creator-rates/` (last crawl 2026-09-27) and
+`micro-vs-nano-creators/` (last crawl 2026-07-29). The two most recent live
+posts (paying-influencers, affiliate) are indexed with the apex canonical.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post, the
+sitemap); app `/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 18
+URLs, equal to main; every live page one self canonical, all JSON-LD parses,
+every Article author is a Person, no em dashes. App sitemap lists the four
+legal pages and matches `app/sitemap.ts`; app `/login` carries noindex. Drift
+unchanged on the landing site: homepage description 180 characters (PR #28),
+6 `app.sixthdegree.app/login` links on the homepage (founder call). No new
+safe fixes in either repo.
+
+Content decision: skipped, per the 2026-12-10 roadmap note. PR #24 is still
+open (since 2026-09-28) and nothing has changed on the live blog since
+September, so Google has nothing new to read and a third pass on unpublished
+drafts adds nothing.
