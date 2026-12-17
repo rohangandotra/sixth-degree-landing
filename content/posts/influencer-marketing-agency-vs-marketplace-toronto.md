@@ -23,7 +23,7 @@ This is the model we built Sixth Degree around: a directory of human-verified To
 
 ## What each actually costs
 
-Whichever route you pick, the creator's own rate doesn't change much. [Toronto creator rates: what nano and micro cost in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current ranges by tier and format. What changes is everything stacked on top of that rate. A marketplace platform fee is usually a flat percentage of the deal, charged once, shown before you commit. An agency's management fee is a separate line, typically billed as a percentage of total campaign spend or a flat retainer, and it exists whether the campaign has three creators or thirty. For a single campaign with two or three Toronto creators, the agency fee and minimum often cost more than the creators themselves.
+Whichever route you pick, the creator's own rate doesn't change much. [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has the current ranges by tier and format. What changes is everything stacked on top of that rate. A marketplace platform fee is usually a flat percentage of the deal, charged once, shown before you commit. An agency's management fee is a separate line, typically billed as a percentage of total campaign spend or a flat retainer, and it exists whether the campaign has three creators or thirty. For a single campaign with two or three Toronto creators, the agency fee and minimum often cost more than the creators themselves.
 
 ## When the agency is the right call
 
@@ -43,4 +43,4 @@ An agency should be handling both of these for you as part of the fee. A marketp
 
 We're not an agency, and we're not trying to be one. Sixth Degree is a marketplace: every creator is verified by a human before they can take a paid collaboration, rates are visible before you reach out, and payment sits in escrow until the post goes live, so an agreed rate is a rate that actually settles. You do the picking and the messaging; we handle verification, the paperwork, and making sure nobody gets stiffed.
 
-We're in private beta, opening Fall 2026, so the directory isn't public yet. If a marketplace sounds like the better fit for your budget, join the waitlist below to get access when it opens, or email [hello@sixthdegree.app](mailto:hello@sixthdegree.app) with your category and neighbourhood if you'd rather talk it through first.
+We're in private beta, onboarding our first campaigns by invite, so the directory isn't public yet. If a marketplace sounds like the better fit for your budget, join the waitlist below to get access when it opens, or email [hello@sixthdegree.app](mailto:hello@sixthdegree.app) with your category and neighbourhood if you'd rather talk it through first.

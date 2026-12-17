@@ -31,26 +31,30 @@ Key URLs:
 - Blog index: https://sixthdegree.app/blog/
 - https://sixthdegree.app/blog/how-to-do-influencer-marketing/ : a step-by-step
   small business guide to running a first influencer marketing campaign, from
-  setting a goal through paying safely
+  setting a goal through paying safely, with a four-week plan for starting
+  from zero
 - https://sixthdegree.app/blog/how-to-do-creator-marketing-ugc/ : how creator
-  marketing and UGC differ from influencer marketing, and how to hire, brief,
-  and license content-only creators
+  marketing and UGC differ from influencer marketing, what a first UGC test
+  costs, when to hire UGC creators in Toronto, and how to brief and license
+  content-only creators
 - https://sixthdegree.app/blog/influencers-in-toronto/ : the complete guide to
-  finding, vetting, and hiring influencers in Toronto, linking out to the
-  rate and tier posts below
+  finding, vetting, and hiring influencers in Toronto, with neighbourhood and
+  disclosure notes and the hiring steps, linking out to every Toronto post
 - https://sixthdegree.app/blog/find-micro-influencers-ugc-toronto/ : where
   Toronto brands find micro influencers and UGC creators, and how to vet an
   account before reaching out
-- https://sixthdegree.app/blog/toronto-creator-rates/ : CAD rate ranges for
-  Toronto nano and micro creators by deliverable, with two worked budgets
+- https://sixthdegree.app/blog/toronto-creator-rates/ : what Toronto
+  nano and micro influencers charge in CAD by deliverable, the costs on top
+  of the fee (product, ad rights, platform fee, HST), and two worked budgets
 - https://sixthdegree.app/blog/micro-vs-nano-creators/ : how a Toronto brand
   picks between nano and micro creators, with a $1,000 worked example
 - https://sixthdegree.app/blog/brand-deals-1000-10000-followers-canada/ : a
   guide for Canadian nano creators (1,000 to 10,000 followers) on what to
   charge, how to pitch brands, and getting paid safely
 - https://sixthdegree.app/blog/ad-rights-rider-ugc-usage-rights/ : what an ad
-  rights rider is, what organic usage covers by default, and what a paid
-  usage agreement needs to cover
+  rights rider is, what organic usage covers by default, brand ads versus
+  partnership ads, when the licence window starts and ends, and pricing
+  extensions
 - https://sixthdegree.app/blog/seeding-vs-paid-influencer-marketing/ : when
   free-product seeding works, when a campaign needs a paid post instead, and
   how to use seeding to find creators worth paying
@@ -76,6 +80,15 @@ Key URLs:
 - https://sixthdegree.app/blog/paying-influencers-canada-contracts-tax-basics/ :
   what a Canadian brand needs in writing before paying a creator, when a T4A
   applies, and when HST does too
+- https://sixthdegree.app/blog/brand-deal-scam-red-flags/ : the warning signs
+  in a fake brand collaboration DM, from upfront fees to credential requests,
+  and what a legitimate offer looks like instead
+- https://sixthdegree.app/blog/influencer-ambassador-program-canada/ : when a
+  small Canadian brand should move from one-off creator posts to an ongoing
+  ambassador program, who to keep, and what the terms need to say
+- https://sixthdegree.app/blog/toronto-food-influencers-restaurants/ : how
+  Toronto restaurants and cafés hire food influencers: hosted meal or paid
+  post, neighbourhood accounts, running the visit, and tracking covers
 - Terms of service: https://app.sixthdegree.app/terms
 - Privacy policy: https://app.sixthdegree.app/privacy
 - Creator Agreement: https://app.sixthdegree.app/creator-agreement
