@@ -1728,7 +1728,10 @@ dashes, every title 60 characters or fewer and every description 155 or
 fewer. App sitemap lists the four legal pages and matches `app/sitemap.ts`
 and the pages' "Last updated" dates; app `/login` carries noindex. Remaining
 drift: 6 `app.sixthdegree.app/login` links on the homepage (founder call, in
-place since the October redesign). No safe fixes needed in either repo.
+place since the October redesign). New drift: the waitlist block the post
+template appends to every post still said "Private beta opens Fall 2026",
+missed on 2026-11-12 when the post bodies dropped the date. Fixed in the
+template on `claude/seo-weekly-landing`. No app changes.
 
 Content decision: expanded `influencer-marketing-agency-vs-marketplace-toronto/`
 (see the roadmap). It is the only post that owns a priority (a) target
