@@ -3,7 +3,7 @@ title: "Influencers in Toronto: How to Find, Vet and Hire Them"
 description: "How to find Toronto influencers, what nano and micro creators charge in CAD, how to check the audience is local, and the steps from brief to payment."
 target_query: "influencers in toronto"
 date: 2026-08-06
-modified: 2026-12-03
+modified: 2026-12-21
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -53,7 +53,7 @@ Before you hire, decide one thing and say it in your first message: are you only
 
 ## Agency, freelancer, or marketplace?
 
-Everything above assumes you're hiring creators directly. Some Toronto brands instead consider a full-service influencer marketing agency, which runs the whole campaign for a management fee on top of what creators are paid. That's worth it if you have zero hours to spend on this yourself; it's usually overkill for a single-location business running a handful of local posts. [Influencer marketing agency vs. marketplace in Toronto](https://sixthdegree.app/blog/influencer-marketing-agency-vs-marketplace-toronto/) walks through the cost difference and how to decide.
+Everything above assumes you're hiring creators directly. Some Toronto brands instead consider a full-service influencer marketing agency, which runs the whole campaign for a management fee on top of what creators are paid. That's worth it if you have zero hours to spend on this yourself; it's usually overkill for a single-location business running a handful of local posts. [Influencer marketing in Toronto: agency or marketplace?](https://sixthdegree.app/blog/influencer-marketing-agency-vs-marketplace-toronto/) costs the same $1,500 campaign on each route and lists what to ask an agency before you sign.
 
 ## What's different about hiring in Toronto
 

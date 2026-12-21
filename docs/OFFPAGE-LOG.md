@@ -325,3 +325,13 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Digital First Canada** (found through michaelgeist.ca/podcast/episode-108-scott-benzie-on-how-bill-c-10-ignored-canadas-thriving-digital-first-creators; site address not confirmed) - advocacy group for Canadian creators on open platforms, run by the Buffer Festival team. Creator-side reach: offer the brand-deal and usage-rights guides as free creator resources once PR #24 is live.
 
 Checked and not suggested: SaaSHub (guides say it rejects pre-launch and waitlist pages; revisit at launch), Ottawa Business Journal guest blogs (Ottawa experts only).
+
+## Suggested 2026-12-21
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **UBC Small Business Accelerator, guest blog** (sba.ubc.ca/form/guest-blog-submission-form) - a UBC Library program for small business owners with a standing guest post submission form. Unpaid. Pitch a Canadian how-to on what a first creator campaign costs a small shop and what to get in writing.
+- **GTA Business Titans** (listed at podcast.feedspot.com/toronto_business_podcasts) - an interview podcast with business owners who live and work in the Greater Toronto Area. No guest form found; a direct note to the host through the show's Apple Podcasts or Spotify page.
+- **Startup Talk, the TorontoStarts podcast** (Apple Podcasts id1141690499) - interviews with Toronto founders and funders. A different route from the TorontoStarts startup list form suggested 2026-09-14; ask about the podcast in the same note if the list form was already sent.
+
+Checked and not suggested: Small Business, Big Stories (Toronto, no recent episodes found), Edmonton Chamber guest posts (written for its own members), FintechCanada.io (fintech companies only), Canada Web Dir (generic web directory, no audience).
