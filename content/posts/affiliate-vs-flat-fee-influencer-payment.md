@@ -3,7 +3,7 @@ title: "Affiliate vs. Flat Fee: How to Pay an Influencer"
 description: "Affiliate commission and flat-fee payment solve different problems for a brand. How to decide which one fits your product, budget, and creator pool."
 target_query: "affiliate marketing vs influencer marketing"
 date: 2026-09-17
-modified: 2026-09-17
+modified: 2026-12-21
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -50,6 +50,8 @@ A Toronto skincare brand has a $1,000 launch-week budget and one 8,000-follower 
 - **Hybrid:** $100 flat plus 10% commission. The creator is guaranteed something for the time the post takes, keeps upside if it performs, and the brand's downside is capped at $100 per creator instead of $250.
 
 For an established nano or micro creator pool, hybrid or flat fee is usually the fairer default. Commission-only earns its place with a proven product and a wide test of creators who haven't committed real production time yet.
+
+One change is coming for Canadian brands. TikTok has said TikTok Shop, with a built-in affiliate program, will launch in Canada in the first half of 2027. [TikTok Shop Canada: what's confirmed and how brands prepare](https://sixthdegree.app/blog/tiktok-shop-canada-brands/) covers what is and isn't known. The risk question on this page doesn't change when the app does the tracking.
 
 ## Tracking is what makes either one honest
 
