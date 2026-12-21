@@ -184,7 +184,7 @@ for (const post of posts) {
 ${post.html.trimEnd()}
       </div>
       <div class="post__cta">
-        <p>Sixth Degree is a Toronto marketplace for verified nano and micro creators. Private beta opens Fall 2026, and the waitlist gets first access.</p>
+        <p>Sixth Degree is a Toronto marketplace for verified nano and micro creators. We are in private beta, and the waitlist gets first access.</p>
         <a class="btn btn--primary" href="https://sixthdegree.app/#contact">Join the waitlist<span class="btn__arrow">&rarr;</span></a>
       </div>
     </div>
