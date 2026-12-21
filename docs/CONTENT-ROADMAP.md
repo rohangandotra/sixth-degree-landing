@@ -471,3 +471,28 @@ methods.
   beauty and fitness verticals).
 - January: retitle `toronto-creator-rates.md` for 2027 (its title carries
   "2026"), and this post's link text to it.
+
+## 2026-12-21 update, second pass (founder request)
+
+- PR #29 and PR #30 merged the same day at the founder's request.
+- Founder asked for TikTok Shop Canada coverage. TikTok announced on
+  2026-12-09 that the Shop launches in Canada in the first half of 2027.
+  Two posts, one per audience, so they do not compete:
+  `tiktok-shop-canada-brands.md` (Rohan, target "tiktok shop canada") and
+  `tiktok-shop-affiliate-canada-creators.md` (Aaryan, target "tiktok shop
+  affiliate canada"). Reciprocal links from the affiliate vs flat fee post and
+  the brand deals post.
+- The session could not open the TikTok newsroom page or any news site, so
+  the facts come from search results that agreed with each other. The posts
+  carry no executive quotes, no user counts and no Canadian fees. A founder
+  should open the newsroom link before merging.
+- These are news pages and go stale. Update both the week TikTok publishes
+  Canadian fees, seller rules, creator eligibility or a launch date. That
+  update is the third piece; do not write a third post before those facts
+  exist. Candidates once they do: a seller fee and margin walkthrough, and a
+  "TikTok Shop vs paying a creator" comparison if GSC shows the query.
+- News check: from this run on, each run does one search for Canadian creator
+  economy news from the past two weeks (platform launches, Competition Bureau
+  or Ad Standards changes, CRA changes for creators). Write only when the news
+  changes what a Canadian brand or creator should do, and only from sources
+  that can be named.
