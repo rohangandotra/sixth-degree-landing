@@ -1663,3 +1663,77 @@ Content decision: skipped, per the 2026-12-10 roadmap note. PR #24 is still
 open (since 2026-09-28) and nothing has changed on the live blog since
 September, so Google has nothing new to read and a third pass on unpublished
 drafts adds nothing.
+
+## 2026-12-21 (window: 2026-11-24 to 2026-12-21)
+
+Totals: 200 impressions, 9 clicks, average position 9.0 (was 187 / 14 / 8.9).
+Queries: **"how to start influencer marketing" 45 / 0 / 3.6** on
+`how-to-do-influencer-marketing/` (was 46 / 0 / 3.6; flat for the first time
+after eight windows of growth, still no click); "sixth degree" 28 / 2 / 10.2
+(was 23 / 2 / 11.3); the pillar's student queries are unchanged ("for college
+students" 4 / 0 / 2.5, "tips for college students" 3 / 0 / 5.3, "for
+beginners", "for students", "for graduate students" 1 each at position 1);
+"influencer marketing program" 3 / 0 / 25.7; "how to become an influencer
+marketer" 2 / 0 / 36; "influencer programs" 1 / 0 / 18 on `/blog/`; brand
+variants ("six degree app" 3 / 0 / 8, "6 degree" 3 / 0 / 32, "degree60",
+"6 degrees toronto" and others at 1 or 2); "it's not a scam ?" 2 / 0 / 1 on
+the homepage. No exact (a), (b) or (c) target phrase has impressions; rows
+stay at zero and visible. No new non-brand query appeared.
+
+Pages (impressions / clicks / position): `/` 82 / 7 / 9.9 (was 72 / 12 / 9.8);
+`how-to-do-influencer-marketing/` 66 / 1 / 6.0 (was 68 / 1 / 6.1);
+`ad-rights-rider-ugc-usage-rights/` 19 / 0 / 9.5; `/blog/` 11 / 0 / 15.7;
+`paying-influencers...` 6 / 0 / 9.2; `seeding-vs-paid...` 6 / 0 / 6.3;
+`engagement-rate-explained/` 3 / 0 / 4.7; `influencers-in-toronto/`
+2 / 1 / 14; six posts at 1 impression each (brand-deals, kpis, brief, creator
+marketing pillar, agency-vs-marketplace at position 19, micro-vs-nano). Zero
+impressions: find-micro-influencers, affiliate, measure, rates, and the three
+posts that went live on 2026-12-17. App: `/terms` 7, `/login` 2, `/privacy` 1.
+Canada 60 impressions and 7 of 9 clicks; USA 42 and 1 click; India 18 and
+Pakistan 14 (the student queries). Cannibalization: none on non-brand
+queries; the brand query spreads over `/`, three homepage anchors, `/blog/`,
+app `/login` and app `/terms`, as before. The drop in clicks is all brand
+clicks on the homepage (12 to 7) on more impressions.
+
+**PR #24 and PR #28 merged on 2026-12-17.** Three posts and seven expansions
+are live, and the homepage description is 155 characters. Google has seen
+almost none of it yet:
+
+- Search Console last downloaded the sitemap on 2026-12-14, three days before
+  the merge, and still counts 18 URLs. The live sitemap has 21.
+- URL Inspection on all 21 sitemap URLs: 17 PASS, indexed, Google canonical
+  the apex. `micro-vs-nano-creators/` is **indexed again** (recrawled
+  2026-12-19, two days after its rebuild went live). `/` recrawled 2026-12-19,
+  `influencers-in-toronto/` 2026-12-18, `paying-influencers...` 2026-12-17.
+- "URL is unknown to Google": `toronto-food-influencers-restaurants/`,
+  `influencer-ambassador-program-canada/`, `brand-deal-scam-red-flags/` (the
+  three new posts; Google has not fetched the new sitemap or followed the
+  links yet).
+- Still "Crawled - currently not indexed": `toronto-creator-rates/`, last
+  crawl 2026-09-27, so Google has not seen the rebuilt version.
+- Not recrawled since the merge: the influencer marketing pillar (last crawl
+  2026-11-17, so the "how to start" description is not in results yet),
+  `/blog/` (2026-11-18), the creator marketing pillar, the usage rights post,
+  the find-creators post (2026-09-14).
+
+CTR: unchanged diagnosis, fix now live but not crawled. The clock on "two
+windows after the new description is live" starts when URL Inspection shows a
+crawl of the pillar dated after 2026-12-17. Keyword gaps: none new.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post, the
+sitemap); app `/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 21
+URLs, equal to main; live llms.txt equal to main; every live page one self
+canonical, all JSON-LD parses, every Article author is a Person, no em
+dashes, every title 60 characters or fewer and every description 155 or
+fewer. App sitemap lists the four legal pages and matches `app/sitemap.ts`
+and the pages' "Last updated" dates; app `/login` carries noindex. Remaining
+drift: 6 `app.sixthdegree.app/login` links on the homepage (founder call, in
+place since the October redesign). New drift: the waitlist block the post
+template appends to every post still said "Private beta opens Fall 2026",
+missed on 2026-11-12 when the post bodies dropped the date. Fixed in the
+template on `claude/seo-weekly-landing`. No app changes.
+
+Content decision: expanded `influencer-marketing-agency-vs-marketplace-toronto/`
+(see the roadmap). It is the only post that owns a priority (a) target
+("influencer marketing Toronto") and it was the shortest post on the blog,
+untouched since August, sitting at position 19.

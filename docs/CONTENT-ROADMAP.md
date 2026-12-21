@@ -441,3 +441,33 @@ methods.
   slipped from 3.2 to 3.6, the first backward step in eight windows. The page
   Google is ranking is the August version. Merging PR #24 is the fix.
 - No new query appeared this window, so there is no new topic to queue.
+
+## 2026-12-21 update
+
+- PR #24 and PR #28 merged on 2026-12-17. Everything queued since September
+  is live. Google's last sitemap download was 2026-12-14, so the three new
+  posts are still unknown to it and most expansions are not recrawled.
+  `micro-vs-nano-creators.md` came back into the index two days after its
+  rebuild went live, which is the first evidence the "direct answer, table,
+  quick answers" rebuild pattern works here.
+- `influencer-marketing-agency-vs-marketplace-toronto.md` expanded (the run's
+  piece, not a new post): a direct answer up top, the do-it-yourself route as
+  a third option, a three-column comparison table, "$1,500 spent three ways",
+  eight questions to ask a Toronto agency, a note on moving between routes,
+  and "Quick answers". Retitled "Influencer Marketing in Toronto: Agency or
+  Marketplace?" so the title leads with the target phrase. The agency fee
+  figures (10% to 30% of creator spend, retainers of a few thousand dollars,
+  minimums from $5,000 to $50,000 and up) are framed as what published
+  pricing guides commonly quote, mostly American; we have no Toronto agency
+  quotes, and the post says so. The Sixth Degree fee mirrors the homepage FAQ
+  and `toronto-creator-rates.md`; change all three together.
+- Posts still on their first version: affiliate vs flat fee, KPIs, measure,
+  brief, paying in Canada, seeding vs paid, engagement rate, brand deals,
+  scam red flags. None has evidence that justifies a rewrite. Do not refresh
+  them on a schedule; wait for GSC to show a query or an indexing problem.
+- Next runs: prefer skipping until URL Inspection shows the merged pages
+  recrawled. Then judge the pillar's "how to start" CTR, the rates post's
+  indexing, and whether the food post earns impressions (the gate for the
+  beauty and fitness verticals).
+- January: retitle `toronto-creator-rates.md` for 2027 (its title carries
+  "2026"), and this post's link text to it.
