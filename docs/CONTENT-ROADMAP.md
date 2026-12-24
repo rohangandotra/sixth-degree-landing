@@ -471,3 +471,23 @@ methods.
   beauty and fitness verticals).
 - January: retitle `toronto-creator-rates.md` for 2027 (its title carries
   "2026"), and this post's link text to it.
+
+## 2026-12-24 update
+
+- Content step skipped. All 21 sitemap URLs are indexed for the first time:
+  the three December posts were crawled on 2026-12-24, and
+  `toronto-creator-rates.md` came back into the index the same day. Both
+  rebuilt pages are indexed again, so drop the "fold into the Toronto pillar
+  and redirect" fallback from the 2026-11-30 and 2026-12-10 notes.
+- The influencer marketing pillar is still on its 2026-11-17 crawl, so the
+  "how to start" description has not been tested. Do not retitle it until two
+  windows after URL Inspection shows a crawl dated after 2026-12-17.
+- PR #31 (two TikTok Shop Canada posts) is open and needs a founder to open
+  its three source links. Do not add a third unpublished post on top of it.
+- Watch next: whether the food post earns impressions now that it is indexed
+  (the gate for the beauty and fitness verticals), whether the rates post
+  earns any, and `paying-influencers-canada-contracts-tax-basics.md`, which
+  has gone 4, 6, 10 impressions over three windows at position 7 with the
+  queries hidden. If a query surfaces for it, answer that query on the page.
+- First run of January: retitle `toronto-creator-rates.md` for 2027 and
+  update link text that quotes its title.
