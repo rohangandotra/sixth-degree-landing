@@ -335,3 +335,13 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Startup Talk, the TorontoStarts podcast** (Apple Podcasts id1141690499) - interviews with Toronto founders and funders. A different route from the TorontoStarts startup list form suggested 2026-09-14; ask about the podcast in the same note if the list form was already sent.
 
 Checked and not suggested: Small Business, Big Stories (Toronto, no recent episodes found), Edmonton Chamber guest posts (written for its own members), FintechCanada.io (fintech companies only), Canada Web Dir (generic web directory, no audience).
+
+## Suggested 2026-12-24
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **CIRA blog, contributor call** (cira.ca) - the .CA registry's blog has a standing call for contributors with Canadian internet expertise and lists eligibility requirements. Pitch a piece on how Canadian small businesses can check a creator is real before paying.
+- **LinkNow Media blog, guest posts** (linknow.com/blog) - a Montreal web company for small businesses that takes guest posts, links to the author's site and says it promotes posts to a newsletter of nearly 9,000 customers. Pitch "what a first local creator campaign costs".
+- **Toronto Social Media Creators & Influencer Meetups** (meetup.com/toronto-social-media-creators-influencer-meetups) - a Meetup group for Toronto creators. Creator-side reach: a founder joins, attends one event, and asks the organizer about sharing the brand-deal and scam red flag guides with members.
+
+Checked and not suggested: VC4A (built for African ventures), Seedtable (curated, no submission route), Interac's True Northern Hustle podcast (a bank-run show, no guest route found), Futurpreneur blog (no contributor page confirmed).
