@@ -30,9 +30,9 @@ We wrote the brand-side version of this in [how to start an influencer ambassado
 3. Did the comments come from people who could actually buy?
 4. Would the brand reuse the content on its own channels?
 
-Read that list as your scorecard. The first two have nothing to do with how the post performed. They're about what you were like to work with, and they come first for a reason.
+Read that list as your scorecard. The first two have nothing to do with how the post performed.
 
-So the route to an ambassador deal runs through a single paid post with a brand you'd happily post about again. [How to get brand deals with 1,000 to 10,000 followers](https://sixthdegree.app/blog/brand-deals-1000-10000-followers-canada/) covers the pitch and what to charge. Do that one job so cleanly that a second is an easy yes.
+So the route to an ambassador deal runs through a single paid post with a brand you'd happily post about again. [How to get brand deals with 1,000 to 10,000 followers](https://sixthdegree.app/blog/brand-deals-1000-10000-followers-canada/) covers the pitch and what to charge.
 
 ## Ask for it, because most brands won't offer
 
@@ -80,7 +80,7 @@ Monthly fees from one brand add up in a way a single post doesn't. Add the first
 
 Slip or no slip, the income is yours to report. The CRA has a [page for social media influencers](https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/platform-economy/social-media-influencers.html) that says you must report all of it, monetary and non-monetary. Product you receive for posting counts, at its fair market value. As an ambassador you are almost always a contractor and not an employee, so nobody is withholding tax on your behalf. If a deal is exclusive and the brand directs your work closely, raise that with an accountant.
 
-Keep a record from the first month, including the value of any product. [Paying influencers in Canada](https://sixthdegree.app/blog/paying-influencers-canada-contracts-tax-basics/) is written for brands, but it shows the paperwork a careful one will ask you for. None of this is tax advice. If this is your first year earning this way, an hour with an accountant is worth the money.
+[Paying influencers in Canada](https://sixthdegree.app/blog/paying-influencers-canada-contracts-tax-basics/) is written for brands, but it shows the paperwork a careful one will ask you for. None of this is tax advice. If this is your first year earning this way, an hour with an accountant is worth the money.
 
 ## Quick answers
 
@@ -88,7 +88,7 @@ Keep a record from the first month, including the value of any product. [Paying 
 
 **Do brand ambassadors get paid in Canada?** In a real program, yes. At nano size in Toronto that is commonly $100 to $250 a Reel, often a little less per post on a three-month deal. Free product alone in exchange for monthly posts is unpaid work.
 
-**Can you be an ambassador for two brands at once?** Yes, unless you signed exclusivity. Avoid two brands that compete. Your audience will notice before either brand does.
+**Can you be an ambassador for two brands at once?** Yes, unless you signed exclusivity. Don't take two that compete.
 
 **How long does an ambassadorship last?** Three months is a sensible first term: long enough to show results, short enough to leave a bad fit.
 
