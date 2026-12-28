@@ -345,3 +345,13 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Toronto Social Media Creators & Influencer Meetups** (meetup.com/toronto-social-media-creators-influencer-meetups) - a Meetup group for Toronto creators. Creator-side reach: a founder joins, attends one event, and asks the organizer about sharing the brand-deal and scam red flag guides with members.
 
 Checked and not suggested: VC4A (built for African ventures), Seedtable (curated, no submission route), Interac's True Northern Hustle podcast (a bank-run show, no guest route found), Futurpreneur blog (no contributor page confirmed).
+
+## Suggested 2026-12-28
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Cast of Creators** (podcast, listed on Amazon Music and Captivate; recorded at Hvr Studios in Toronto, hosts named in listings as Nelson B. Thall and Casie Stewart) - a Toronto show interviewing people in the local creator economy; a past guest runs Streets of Toronto. No guest form found; a direct note to the hosts.
+- **BusinessTO newsletter and the Small Business Forum** (City of Toronto, toronto.ca/business-economy) - the City's own newsletter for local business owners, which has offered "showcase your products or services" slots at its Small Business Forum. Ask Toronto Economic Development whether a free guide for owners can be listed. Different from Digital Main Street (2026-09-10) and Start Up HERE Toronto (2026-09-03).
+- **Campaign Canada** (campaigncanada.ca) - national marketing trade publication that ran an influencer marketing feature in 2026. No contributor page found, so a cold note to the editor. Different outlet from Strategy (2026-09-17). Hold the story pitch until the first managed campaign wraps; an opinion piece on verifying creators by hand could go sooner.
+
+Checked and not suggested: Metrobi write-for-us (delivery software, not a Canadian audience), Canadian Podcaster magazine (for podcasters), Notable Life "Out of Office" (search results could not confirm it is a separate show from Cast of Creators).
