@@ -516,3 +516,45 @@ methods.
   queries hidden. If a query surfaces for it, answer that query on the page.
 - First run of January: retitle `toronto-creator-rates.md` for 2027 and
   update link text that quotes its title.
+
+## 2026-12-28 update
+
+- New creator-side spoke `how-to-become-a-brand-ambassador-canada.md` (Rohan,
+  target "how to become a brand ambassador in canada"). GSC-driven: four days
+  after `influencer-ambassador-program-canada.md` was indexed it drew "how to
+  become a brand ambassador in canada" (position 10) and "influencer career
+  path canada" (position 11). Those are creators, and that page is written
+  for brands. Two impressions is thin evidence; the positions on a page that
+  does not answer the question are the reason to act on it.
+- What it covers that nothing else does: the three things the title means in
+  Canada (event staff, code-and-commission programs, a paid recurring deal),
+  the brand's four questions read as a creator's scorecard, a proposal
+  message with a three-month bundle price, four checks on application-form
+  programs, the terms to read before signing, and the tax change when one
+  brand pays you monthly. It links out for rates, pitching, scams, usage
+  rights and commission instead of repeating them.
+- Reciprocal links added to the brand-side ambassador post and the brand
+  deals post. The $175 Reel and the 25% to 100% paid usage uplift mirror
+  `toronto-creator-rates.md` and `brand-deals-1000-10000-followers-canada.md`;
+  change them together.
+- The post links the CRA's page for social media influencers. This session
+  could not open canada.ca; the wording ("monetary and non-monetary") comes
+  from a search result quoting the page. A founder should open the link
+  before merging.
+- This overrides the 2026-12-24 note not to add a third unpublished post on
+  PR #31. That note assumed no new evidence. The post depends on nothing in
+  the TikTok posts and can merge without them.
+- `claude/seo-weekly-landing` was merged into `claude/seo-content-drafts` in
+  this run because both branches appended to this file and the two PRs
+  conflicted with each other. Merge #32 and #31 in either order.
+- The waitlist form on the homepage is brand-only (it requires a brand
+  website and posts `role=brand`). Creator-side posts therefore send creators
+  to a form that does not fit them, with the hello@ address as the fallback.
+  A creator option on the form is a founder call, not a blog change.
+- Creator-side now has three live or pending spokes (brand deals, scam red
+  flags, this one) and the TikTok affiliate post. If two of them earn
+  impressions, a creator-side hub page is the next structural step.
+- Next run (2026-12-31): retitle `toronto-creator-rates.md` for 2027 and
+  update link text that quotes its title. Do it then, not on 2027-01-04: the
+  page went from 0 to 18 impressions in the four days after it was reindexed
+  and its title goes stale on January 1.

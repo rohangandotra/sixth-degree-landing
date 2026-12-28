@@ -96,6 +96,9 @@ Key URLs:
 - https://sixthdegree.app/blog/toronto-food-influencers-restaurants/ : how
   Toronto restaurants and cafés hire food influencers: hosted meal or paid
   post, neighbourhood accounts, running the visit, and tracking covers
+- https://sixthdegree.app/blog/how-to-become-a-brand-ambassador-canada/ : for
+  Canadian creators: how paid, recurring brand ambassador deals actually
+  start, how to propose one, and what to check before signing
 - Terms of service: https://app.sixthdegree.app/terms
 - Privacy policy: https://app.sixthdegree.app/privacy
 - Creator Agreement: https://app.sixthdegree.app/creator-agreement
