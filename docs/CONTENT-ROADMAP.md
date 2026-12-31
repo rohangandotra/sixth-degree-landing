@@ -471,3 +471,42 @@ methods.
   beauty and fitness verticals).
 - January: retitle `toronto-creator-rates.md` for 2027 (its title carries
   "2026"), and this post's link text to it.
+
+## 2026-12-24 update
+
+- Content step skipped. All 21 sitemap URLs are indexed for the first time:
+  the three December posts were crawled on 2026-12-24, and
+  `toronto-creator-rates.md` came back into the index the same day. Both
+  rebuilt pages are indexed again, so drop the "fold into the Toronto pillar
+  and redirect" fallback from the 2026-11-30 and 2026-12-10 notes.
+- The influencer marketing pillar is still on its 2026-11-17 crawl, so the
+  "how to start" description has not been tested. Do not retitle it until two
+  windows after URL Inspection shows a crawl dated after 2026-12-17.
+- PR #31 (two TikTok Shop Canada posts) is open and needs a founder to open
+  its three source links. Do not add a third unpublished post on top of it.
+- Watch next: whether the food post earns impressions now that it is indexed
+  (the gate for the beauty and fitness verticals), whether the rates post
+  earns any, and `paying-influencers-canada-contracts-tax-basics.md`, which
+  has gone 4, 6, 10 impressions over three windows at position 7 with the
+  queries hidden. If a query surfaces for it, answer that query on the page.
+- First run of January: retitle `toronto-creator-rates.md` for 2027 and
+  update link text that quotes its title.
+
+## 2026-12-31 update
+
+- `toronto-creator-rates.md` retitled for 2027 as planned, with the review
+  line and the ten links that quote its title. Shipped on
+  `claude/seo-weekly-landing` (PR #32), not on the content branch, so it can
+  merge before PR #31's source links are checked. The ranges did not change:
+  there is no new rate data. If a founder has seen rates move, edit the table
+  and `brand-deals-1000-10000-followers-canada.md` together.
+- No new post. Three finished posts are waiting in PR #31 (two TikTok Shop
+  Canada posts and the creator-side brand ambassador post). A fourth
+  unpublished post helps nobody. The next new post waits until PR #31 merges
+  or Search Console shows a query with no page.
+- After the retitle is live, watch whether the rates page keeps the position
+  near 7 it has held since 2026-12-24 and whether a query surfaces. It is the
+  only Toronto page earning impressions, and it links to the Toronto pillar
+  in its second paragraph.
+- Still waiting on a recrawl of both pillars. Nothing to change on either
+  until Google has read the December versions.

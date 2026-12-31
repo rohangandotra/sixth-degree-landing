@@ -47,7 +47,7 @@ Settle it before the quote, not after: are you licensing this for organic use on
 
 ## What a first UGC test costs
 
-[Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) puts UGC-only content at $80 to $200 per asset from a nano creator and $250 to $700 from a micro creator, for organic use on your own channels. Paid ad rights typically add 25% to 100%, priced by how long the ads run.
+[Toronto influencer rates: what creators charge in 2027](https://sixthdegree.app/blog/toronto-creator-rates/) puts UGC-only content at $80 to $200 per asset from a nano creator and $250 to $700 from a micro creator, for organic use on your own channels. Paid ad rights typically add 25% to 100%, priced by how long the ads run.
 
 That last part is how you keep a test cheap. You can't know which clip deserves a year of ad spend until it has run, and you can't run it without ad rights. So buy a short window on everything and a long one on the winners. Ask each creator for two numbers before you book: the price for 30 days of paid usage, and the price to extend.
 
