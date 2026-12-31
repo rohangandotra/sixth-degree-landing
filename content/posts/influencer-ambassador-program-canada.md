@@ -3,7 +3,7 @@ title: "How to Start an Influencer Ambassador Program in Canada"
 description: "When a small Canadian brand should move from one-off creator posts to an ongoing ambassador program, who to pick, and what the terms need to say."
 target_query: "influencer program canada"
 date: 2026-11-16
-modified: 2026-11-16
+modified: 2026-12-28
 author: "Aaryan Juneja, co-founder of Sixth Degree"
 ---
 
@@ -12,6 +12,8 @@ A Toronto bakery pays a food creator for one Reel. It does fine. Two months late
 That is the whole argument for an ambassador program. One post introduces a brand. The third post from the same person reads like a habit, and a habit is what an audience actually trusts.
 
 Most small brands never get there, because they treat every campaign as a fresh start: new creators, new brief, new negotiation. This post covers the step after your first campaign, when you stop hiring strangers and start working with the same few people on a schedule.
+
+It's written for the brand. If you're a creator who wants to be one of those few people, read [how to become a brand ambassador in Canada](https://sixthdegree.app/blog/how-to-become-a-brand-ambassador-canada/) instead.
 
 ## What a program is, and what it isn't
 

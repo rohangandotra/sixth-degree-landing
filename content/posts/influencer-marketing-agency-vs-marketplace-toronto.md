@@ -43,7 +43,7 @@ The weak points are payment and paper. Pay upfront and you are trusting a strang
 
 ## $1,500 spent three ways
 
-Take a first campaign with six nano creators at $250 each, a Reel and a story set apiece. That is $1,500 in creator fees, inside the ranges in [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/). The creator's rate barely moves between routes. What changes is the line stacked on top.
+Take a first campaign with six nano creators at $250 each, a Reel and a story set apiece. That is $1,500 in creator fees, inside the ranges in [Toronto influencer rates: what creators charge in 2027](https://sixthdegree.app/blog/toronto-creator-rates/). The creator's rate barely moves between routes. What changes is the line stacked on top.
 
 **Do it yourself:** $1,500. No fee. Six negotiations, six e-transfers, and no recourse on a no-show.
 

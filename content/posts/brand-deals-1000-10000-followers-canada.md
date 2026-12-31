@@ -3,7 +3,7 @@ title: "How to Get Brand Deals With 1,000 to 10,000 Followers"
 description: "A practical guide for Canadian nano creators (1,000 to 10,000 followers): what to charge, how to pitch brands, and the mistakes that cost first deals."
 target_query: "how to get brand deals with 1000 followers"
 date: 2026-08-17
-modified: 2026-09-28
+modified: 2026-12-28
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
@@ -17,7 +17,7 @@ That's a different sale than the one influencer marketing usually gets pitched a
 
 ## What to actually charge
 
-Toronto is the market we have hard numbers for, and they're a reasonable starting anchor for nano creators anywhere in Canada, adjusted for your own engagement and niche. As of mid-2026: static feed posts commonly run $50 to $150, a reel or short video $100 to $250, and a three-to-five-frame story set $30 to $100. UGC-only content, meaning you shoot it but never post it to your own account, often prices similarly or a bit higher per asset, because the brand is paying for production and a licence rather than for reach. The full breakdown, including what moves a quote up or down, is in [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/), and the tier definitions themselves are in [Micro vs nano influencers: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/)
+Toronto is the market we have hard numbers for, and they're a reasonable starting anchor for nano creators anywhere in Canada, adjusted for your own engagement and niche. As of our December 2026 review: static feed posts commonly run $50 to $150, a reel or short video $100 to $250, and a three-to-five-frame story set $30 to $100. UGC-only content, meaning you shoot it but never post it to your own account, often prices similarly or a bit higher per asset, because the brand is paying for production and a licence rather than for reach. The full breakdown, including what moves a quote up or down, is in [Toronto influencer rates: what creators charge in 2027](https://sixthdegree.app/blog/toronto-creator-rates/), and the tier definitions themselves are in [Micro vs nano influencers: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/)
 
 Two things cost first-time creators real money. First, quoting a flat "whatever you think is fair," which hands a brand every incentive to lowball and no anchor to push back against. Second, treating "exposure" as a form of payment. A follower count is not currency, and a brand that offers only exposure for a full production job is telling you, honestly, what it thinks the work is worth.
 
@@ -32,6 +32,10 @@ You don't need a designer or a slide deck. A brand vetting creators wants three 
 Cold outreach works better than most creators expect, mostly because most creators never try it. A short, specific message beats a generic one every time: name the business, say what you actually like about it, and propose one concrete idea, not "let's collab." Local businesses in particular are used to being pitched badly, so a message that shows you've actually used the product stands out immediately.
 
 Beyond cold outreach, three channels do most of the work: tagging the business in your own organic posts, which puts you on their radar before you ever pitch; local hashtags and location tags, which is how a lot of small businesses actually find creators in the first place; and creator marketplaces, where brands come looking for verified nano and micro accounts instead of the other way around. If you're weighing whether influencer collaborations or UGC-only work fits you better, [How to do influencer marketing: a small business guide](https://sixthdegree.app/blog/how-to-do-influencer-marketing/) explains how brands think about that decision, which is useful context for pitching either kind.
+
+A fourth channel is on the way. TikTok has said its Shop affiliate program will reach Canadian creators in the first half of 2027, paying commission on sales without a negotiated deal. [TikTok Shop affiliate in Canada: a creator's prep guide](https://sixthdegree.app/blog/tiktok-shop-affiliate-canada-creators/) covers what to do before it opens.
+
+Once one paid job has gone well, the next step is turning it into a monthly one. [How to become a brand ambassador in Canada](https://sixthdegree.app/blog/how-to-become-a-brand-ambassador-canada/) covers how to ask and what to check before you sign.
 
 ## Settle usage rights before you settle price
 

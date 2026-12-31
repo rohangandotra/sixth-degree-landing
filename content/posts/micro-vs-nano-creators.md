@@ -40,7 +40,7 @@ The catch: as accounts grow, the audience spreads out. A 60,000-follower Toronto
 
 A reel usually costs more than a static post, often double, because it takes longer to make and travels further when it works. Stories cost less than either and are the natural home for a promo code, because the link is one tap away.
 
-That's why "what's your rate?" is an incomplete question. Ask for the rate per deliverable, then match the deliverable to the goal: Stories with a code when you want measurable orders, a reel when you want reach. The full table by tier and deliverable is in [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/).
+That's why "what's your rate?" is an incomplete question. Ask for the rate per deliverable, then match the deliverable to the goal: Stories with a code when you want measurable orders, a reel when you want reach. The full table by tier and deliverable is in [Toronto influencer rates: what creators charge in 2027](https://sixthdegree.app/blog/toronto-creator-rates/).
 
 ## $1,000 spent both ways
 

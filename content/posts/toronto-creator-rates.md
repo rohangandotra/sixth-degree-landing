@@ -1,15 +1,15 @@
 ---
-title: "Toronto Influencer Rates: What Creators Charge in 2026"
+title: "Toronto Influencer Rates: What Creators Charge in 2027"
 description: "How much Toronto influencers charge in CAD: nano and micro rates per post, Reel, story set and UGC asset, the costs on top, and two worked budgets."
 target_query: "toronto influencer rates"
 date: 2026-07-28
-modified: 2026-11-30
+modified: 2026-12-31
 author: "Rohan Gandotra, co-founder of Sixth Degree"
 ---
 
 How much do Toronto influencers charge? The short answer: a nano creator (1,000 to 10,000 followers) charges $50 to $150 for a static post and $100 to $250 for a Reel. A micro creator (10,000 to 100,000 followers) charges $250 to $800 for a post and $400 to $1,500 or more for a Reel. Those are fees to the creator. Product, ad rights, platform fees and sometimes HST sit on top, and this page prices those too.
 
-Every brand conversation we have lands on this question inside ten minutes, and these are the ranges we quote. All figures are Canadian dollars. We last reviewed this page in November 2026. (This post is the deep dive on price. For where to find creators and how to vet them too, see [Influencers in Toronto: how to find and hire them](https://sixthdegree.app/blog/influencers-in-toronto/).)
+Every brand conversation we have lands on this question inside ten minutes, and these are the ranges we quote. All figures are Canadian dollars. We last reviewed this page in December 2026 and kept every range as it was for 2027. (This post is the deep dive on price. For where to find creators and how to vet them too, see [Influencers in Toronto: how to find and hire them](https://sixthdegree.app/blog/influencers-in-toronto/).)
 
 Two definitions first. Nano creators run roughly 1,000 to 10,000 followers; micro creators run roughly 10,000 to 100,000. If you're still deciding which tier fits your goal, start with [Micro vs nano influencers: which fits a Toronto brand?](https://sixthdegree.app/blog/micro-vs-nano-creators/) This post is just about price.
 

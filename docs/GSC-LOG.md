@@ -1737,3 +1737,235 @@ Content decision: expanded `influencer-marketing-agency-vs-marketplace-toronto/`
 (see the roadmap). It is the only post that owns a priority (a) target
 ("influencer marketing Toronto") and it was the shortest post on the blog,
 untouched since August, sitting at position 19.
+
+## 2026-12-24 (window: 2026-11-27 to 2026-12-24)
+
+Totals: 203 impressions, 10 clicks, average position 9.4 (was 200 / 9 / 9.0).
+Queries: **"how to start influencer marketing" 44 / 0 / 3.5** on
+`how-to-do-influencer-marketing/` (was 45 / 0 / 3.6; flat for a second
+window, still no click); "sixth degree" 26 / 2 / 10.1 (was 28 / 2 / 10.2);
+the pillar's student queries are unchanged ("for college students"
+4 / 0 / 2.5, "tips for college students" 2 / 0 / 7.5, "for beginners", "for
+students" and "for graduate students" 1 each at position 1); "influencer
+marketing program" 3 / 0 / 25.7; "how to become an influencer marketer"
+2 / 0 / 36; "influencer programs" 1 / 0 / 18 on `/blog/`; brand variants
+("6 degree" 5 / 0 / 25, "six degree app" 3 / 0 / 8, "degree60", "six degree",
+"6 degrees toronto" and others at 1 or 2); "it's not a scam ?" 2 / 0 / 1 on
+the homepage. One new non-brand query: "micro macro nano" 2 / 0 / 56 on
+`micro-vs-nano-creators/`, the first query that page has shown since it came
+back into the index. No exact (a), (b) or (c) target phrase has impressions;
+all thirteen rows stay at zero and visible, unchanged from 2026-12-21.
+
+Pages (impressions / clicks / position): `/` 85 / 8 / 9.9 (was 82 / 7 / 9.9);
+`how-to-do-influencer-marketing/` 64 / 1 / 6.1 (was 66 / 1 / 6.0);
+`ad-rights-rider-ugc-usage-rights/` 15 / 0 / 9.5 (was 19);
+`/blog/` 11 / 0 / 15.7; **`paying-influencers...` 10 / 0 / 7.0** (was
+6 / 0 / 9.2, and 4 the window before; Google hides the queries);
+`seeding-vs-paid...` 6 / 0 / 6.3; `engagement-rate-explained/` 3 / 0 / 4.7;
+`micro-vs-nano-creators/` 3 / 0 / 38.7 (was 1); `influencers-in-toronto/`
+2 / 1 / 14; five posts at 1 impression each (brand-deals, kpis, brief,
+creator marketing pillar, agency-vs-marketplace at position 19). Zero
+impressions: find-micro-influencers, affiliate, measure, rates, and the three
+posts that went live on 2026-12-17 (indexed today, see below). App: `/terms`
+7, `/login` 2, `/privacy` 1. Canada 69 impressions and 8 of 10 clicks; USA 40
+and 1 click; India 16 and Pakistan 14 (the student queries). Cannibalization:
+none on non-brand queries; the brand query spreads over `/`, three homepage
+anchors, `/blog/`, app `/login` and app `/terms`, as before.
+
+**All 21 sitemap URLs are indexed, for the first time.** Search Console
+downloaded the sitemap on 2026-12-24 and counts 21 URLs. URL Inspection on
+all 21: PASS, "Submitted and indexed", Google canonical the apex on every one.
+
+- The three new posts (food influencers, ambassador program, scam red flags)
+  were crawled and indexed on 2026-12-24.
+- `toronto-creator-rates/` is **indexed again**, crawled 2026-12-24. It had
+  been "Crawled - currently not indexed" since at least 2026-11-30. With
+  `micro-vs-nano-creators/` on 2026-12-19, both dropped pages came back
+  within a week of their rebuilds going live. The fold-and-redirect fallback
+  in the roadmap is no longer needed.
+- Also crawled 2026-12-24: `/blog/`, the brief post, the engagement rate post.
+- Not recrawled since the 2026-12-17 merge: the influencer marketing pillar
+  (last crawl 2026-11-17), the creator marketing pillar (2026-11-16), the
+  usage rights post (2026-10-29), the find-creators post (2026-09-14),
+  agency-vs-marketplace (2026-12-04, so its 2026-12-21 rewrite is unseen),
+  seeding (2026-11-18), brand deals (2026-11-18), affiliate (2026-09-22),
+  KPIs (2026-09-13), measure (2026-12-06).
+
+CTR: unchanged diagnosis. "how to start influencer marketing" has 44
+impressions at position 3.5 and no click, and Google is still showing the
+November version of the page. The clock on "two windows after the new
+description is live" has not started; it starts when URL Inspection shows a
+crawl of the pillar dated after 2026-12-17. Keyword gaps: none. "micro macro
+nano" lands on the page written for it.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post, the
+sitemap); app `/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 21
+URLs, equal to main; live llms.txt and robots.txt equal to main; every live
+page one self canonical, all JSON-LD parses, every Article author is a
+Person, no em dashes, every title 60 characters or fewer and every
+description 155 or fewer. The "Fall 2026" line is gone from every live post
+(PR #30). `npm run build:blog` on main produces no diff. App sitemap lists
+the four legal pages and matches `app/sitemap.ts` and the pages' "Last
+updated" dates; app `/login` carries noindex. Remaining drift: 6
+`app.sixthdegree.app/login` links on the homepage (founder call, in place
+since the October redesign). No safe fixes needed in either repo.
+
+News check (one search, per the 2026-12-21 roadmap note): nothing dated in
+the past two weeks on Canadian creator rules, platform launches or CRA
+changes. PR #31 (the two TikTok Shop Canada posts) is open and waiting on a
+founder to open its three source links; this session could not reach
+newsroom.tiktok.com either.
+
+Content decision: skipped. Nothing on the live site lacks a page, and the
+pages whose rewrites matter most have not been recrawled, so there is no new
+evidence to act on.
+
+## 2026-12-28 (window: 2026-11-30 to 2026-12-27)
+
+Totals: 224 impressions, 10 clicks, average position 9.8 (was 203 / 10 / 9.4).
+Queries: "how to start influencer marketing" 41 / 0 / 3.7 on
+`how-to-do-influencer-marketing/` (was 44 / 0 / 3.5; third flat window, still
+no click); "sixth degree" 28 / 1 / 11.6 (was 26 / 2 / 10.1); the pillar's
+student queries are unchanged ("for college students" 3 / 0 / 3.0, "tips for
+college students" 2 / 0 / 7.5, "for beginners", "for students" and "for
+graduate students" 1 each at position 1); "influencer marketing program"
+3 / 0 / 25.7; "how to become an influencer marketer" 2 / 0 / 36; "micro macro
+nano" 2 / 0 / 56; brand variants at 1 to 3 each. **Three new non-brand
+queries, all on `influencer-ambassador-program-canada/`**, which was indexed
+on 2026-12-24: "influencer and ambassador programs" 2 / 0 / 20, **"how to
+become a brand ambassador in canada" 1 / 0 / 10** and "influencer career path
+canada" 1 / 0 / 11. The first is the page's own topic. The other two are
+creators asking how to get the deal, and the page is written for the brand
+offering it. No exact (a), (b) or (c) target phrase has impressions; all
+thirteen rows stay at zero and visible, unchanged from 2026-12-24.
+
+Pages (impressions / clicks / position): `/` 82 / 7 / 9.4 (was 85 / 8 / 9.9);
+`how-to-do-influencer-marketing/` 58 / 1 / 5.9 (was 64 / 1 / 6.1);
+`ad-rights-rider-ugc-usage-rights/` 19 / 0 / 9.6 (was 15);
+**`toronto-creator-rates/` 18 / 1 / 7.1** (was 0; every impression is from
+2026-12-24 on, the day it came back into the index, with 11 on 2026-12-26
+alone; Google hides the queries); `/blog/` 10 / 0 / 16.2;
+`paying-influencers...` 10 / 0 / 7.0 (flat, queries still hidden);
+`influencer-ambassador-program-canada/` 6 / 0 / 12.0 (was 0);
+`seeding-vs-paid...` 5 / 0 / 7.0; `engagement-rate-explained/` 4 / 0 / 10.8;
+`brand-deal-scam-red-flags/` 3 / 0 / 52.3 (was 0); `micro-vs-nano-creators/`
+3 / 0 / 38.7; `influencers-in-toronto/` 2 / 1 / 14; five posts at 1 each
+(brand-deals, kpis, brief, creator marketing pillar, agency-vs-marketplace at
+position 19). Zero impressions: find-micro-influencers, affiliate, measure,
+and `toronto-food-influencers-restaurants/` (indexed four days, nothing yet).
+App: `/terms` 6, `/login` 1, `/privacy` 1. Canada 84 impressions and 8 of 10
+clicks (was 69); USA 37 and 1 click; India 23 and Pakistan 14 (the student
+queries). Cannibalization: none on non-brand queries; the brand query spreads
+over `/`, three homepage anchors, `/blog/`, app `/login` and app `/terms`, as
+before.
+
+Indexing: all 21 sitemap URLs PASS, "Submitted and indexed", Google canonical
+the apex on every one, for the second run in a row. Search Console's last
+sitemap download is still 2026-12-24 (21 URLs). Crawled since the last run:
+`/` (2026-12-27) and the usage rights post (2026-12-26, its first crawl since
+2026-10-29, so its December expansion is now seen). Still not recrawled since
+the 2026-12-17 merge: the influencer marketing pillar (2026-11-17), the
+creator marketing pillar (2026-11-16), find-creators (2026-09-14),
+agency-vs-marketplace (2026-12-04), seeding (2026-11-18), affiliate
+(2026-09-22), KPIs (2026-09-13), measure (2026-12-06).
+
+CTR: unchanged diagnosis. "how to start influencer marketing" has 41
+impressions at position 3.7 and no click, and Google is still showing the
+November version of the pillar. The two-window clock has not started. Keyword
+gap, the first real one since November: "how to become a brand ambassador in
+canada" and "influencer career path canada" reach a brand-side page at
+positions 10 and 11 with no creator-side page to land on. Two impressions is
+thin, but the page had been indexed for three days when it drew them.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post, the
+sitemap); app `/blog` and `/blog/<slug>` 308 to the apex blog; live sitemap 21
+URLs, equal to main; live llms.txt and robots.txt equal to main; every live
+page one self canonical, all JSON-LD parses, every Article author is a
+Person, no em dashes, no "Fall 2026", every post title 60 characters or fewer
+and every description 155 or fewer. `npm run build:blog` on main produces no
+diff. App sitemap lists the four legal pages and matches `app/sitemap.ts`;
+app `/login` carries noindex. Remaining drift: 6 `app.sixthdegree.app/login`
+links on the homepage (founder call, in place since the October redesign). No
+safe fixes needed in either repo.
+
+News check: nothing dated in the past two weeks on Canadian creator rules,
+platform launches or CRA changes. PR #31 is still open.
+
+Content decision: new creator-side spoke
+`how-to-become-a-brand-ambassador-canada.md` on `claude/seo-content-drafts`
+(see the roadmap), written for the gap above.
+
+## 2026-12-31 (window: 2026-12-03 to 2026-12-30)
+
+Totals: 213 impressions, 9 clicks, average position 10.4 (was 224 / 10 / 9.8;
+the window lost its busiest early-December days and the holiday week is
+quiet). Queries: "how to start influencer marketing" 38 / 0 / 3.7 on
+`how-to-do-influencer-marketing/` (was 41 / 0 / 3.7; fourth flat-to-down
+window, still no click); "sixth degree" 30 / 1 / 12.7 (was 28 / 1 / 11.6);
+the pillar's student queries ("for college students" 3 / 0 / 3.0, "tips for
+college students" 2 / 0 / 7.5, "for beginners" and "for graduate students" 1
+each at position 1); "how to become an influencer marketer" 2 / 0 / 36;
+"influencer marketing program" 1 / 0 / 27; "micro macro nano" 2 / 0 / 56;
+on the ambassador post "influencer and ambassador programs" 2 / 0 / 20, "how
+to become a brand ambassador in canada" 1 / 0 / 10, "influencer career path
+canada" 1 / 0 / 11 and one new query, "ambassador program" 1 / 0 / 83; brand
+variants at 1 to 3 each. No exact (a), (b) or (c) target phrase has
+impressions; all thirteen rows stay at zero and visible, unchanged.
+
+Pages (impressions / clicks / position): `/` 83 / 6 / 10.1 (was 82 / 7 / 9.4);
+`how-to-do-influencer-marketing/` 50 / 1 / 5.4 (was 58 / 1 / 5.9);
+**`toronto-creator-rates/` 20 / 1 / 6.9** (was 18 / 1 / 7.1; by day from
+2026-12-24: 1, 3, 11, 3, 1, 1, so the 2026-12-26 spike has not repeated yet;
+queries still hidden); `ad-rights-rider-ugc-usage-rights/` 16 / 0 / 9.4 (was
+19); `paying-influencers...` 10 / 0 / 7.0 (flat, last impressions 2026-12-22
+at position 3); `/blog/` 8 / 0 / 16.6; `influencer-ambassador-program-canada/`
+7 / 0 / 22.1 (was 6 / 0 / 12.0); `engagement-rate-explained/` 4 / 0 / 10.8;
+`seeding-vs-paid...` 3 / 0 / 5.0 (was 5); `brand-deal-scam-red-flags/`
+3 / 0 / 52.3; `micro-vs-nano-creators/` 3 / 0 / 38.7;
+`influencers-in-toronto/` 2 / 1 / 14; five posts at 1 each (brand-deals,
+kpis, brief, creator marketing pillar, agency-vs-marketplace at position
+19). Zero impressions: find-micro-influencers, affiliate, measure, and
+`toronto-food-influencers-restaurants/` (indexed a week, nothing yet). App:
+`/terms` 6, `/login` 1, `/privacy` 1. Canada 79 impressions and 7 of 9 clicks
+(was 84); USA 38 and 1 click; India 23; Pakistan 12; UK 11. Cannibalization:
+none on non-brand queries; the brand query spreads over `/`, three homepage
+anchors, `/blog/`, app `/login` and app `/terms`, as before.
+
+Indexing: all 21 sitemap URLs PASS, "Submitted and indexed", Google canonical
+the apex on every one, third run in a row. Search Console's last sitemap
+download is still 2026-12-24 (21 URLs). No page has been crawled since the
+last run; the newest crawl is `/` on 2026-12-27. Still on a crawl older than
+the 2026-12-17 merge: the influencer marketing pillar (2026-11-17), the
+creator marketing pillar (2026-11-16), find-creators (2026-09-14),
+agency-vs-marketplace (2026-12-04), seeding (2026-11-18), affiliate
+(2026-09-22), KPIs (2026-09-13), measure (2026-12-06).
+
+CTR: unchanged diagnosis. "how to start influencer marketing" has 38
+impressions at position 3.7 and no click, and Google is still showing the
+November version of the pillar. The two-window clock has not started. Keyword
+gaps: none new. The creator-side ambassador queries have their page waiting
+in PR #31.
+
+Audit: every fetched URL 200; www 308s to apex (home, /blog/, a post, the
+sitemap); http 308s to https; app `/blog` and `/blog/<slug>` 308 to the apex
+blog; live sitemap 21 URLs, equal to main; live llms.txt and robots.txt equal
+to main; every live page one self canonical, all JSON-LD parses, every
+Article author is a Person, no em dashes, no "Fall 2026", every title 60
+characters or fewer and every description 155 or fewer. App sitemap lists the
+four legal pages and matches `app/sitemap.ts`; app `/login` and
+`/request-invite` carry noindex. Remaining drift: 6
+`app.sixthdegree.app/login` links on the homepage (founder call, in place
+since the October redesign). No app changes.
+
+Safe fix, on `claude/seo-weekly-landing`: `toronto-creator-rates.md` retitled
+"Toronto Influencer Rates: What Creators Charge in 2027", its review line
+updated, and the ten links in other posts that quote the title updated to
+match. The ranges themselves are unchanged. It rides on PR #32 so it is not
+held behind the source checks PR #31 needs.
+
+News check: nothing dated in the past two weeks on Canadian creator rules,
+platform launches or CRA changes. PR #31 is still open.
+
+Content decision: the rates refresh is this run's piece. No new post: three
+finished posts are already waiting in PR #31, Search Console shows no gap
+without a page, and the rewrites that matter most have not been recrawled.
