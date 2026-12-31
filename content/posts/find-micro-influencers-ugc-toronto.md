@@ -49,7 +49,7 @@ A profile that looks right can still be wrong. Four checks, a minute each.
 
 ## A first message you can copy
 
-"Love your content, what are your rates?" makes the creator guess your budget and your scope. You get a quote padded to cover every possibility, or a lowball that turns into scope creep. A message that gets a straight answer names the deliverable, the dates, the usage, and a budget band. [Toronto influencer rates: what creators charge in 2026](https://sixthdegree.app/blog/toronto-creator-rates/) has ranges by tier and deliverable if you don't know what band to name.
+"Love your content, what are your rates?" makes the creator guess your budget and your scope. You get a quote padded to cover every possibility, or a lowball that turns into scope creep. A message that gets a straight answer names the deliverable, the dates, the usage, and a budget band. [Toronto influencer rates: what creators charge in 2027](https://sixthdegree.app/blog/toronto-creator-rates/) has ranges by tier and deliverable if you don't know what band to name.
 
 Here's one for a paid post. Change the details and keep the shape:
 

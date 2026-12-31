@@ -558,3 +558,22 @@ methods.
   update link text that quotes its title. Do it then, not on 2027-01-04: the
   page went from 0 to 18 impressions in the four days after it was reindexed
   and its title goes stale on January 1.
+
+## 2026-12-31 update
+
+- `toronto-creator-rates.md` retitled for 2027 as planned, with the review
+  line and the ten links that quote its title. Shipped on
+  `claude/seo-weekly-landing` (PR #32), not on the content branch, so it can
+  merge before PR #31's source links are checked. The ranges did not change:
+  there is no new rate data. If a founder has seen rates move, edit the table
+  and `brand-deals-1000-10000-followers-canada.md` together.
+- No new post. Three finished posts are waiting in PR #31 (two TikTok Shop
+  Canada posts and the creator-side brand ambassador post). A fourth
+  unpublished post helps nobody. The next new post waits until PR #31 merges
+  or Search Console shows a query with no page.
+- After the retitle is live, watch whether the rates page keeps the position
+  near 7 it has held since 2026-12-24 and whether a query surfaces. It is the
+  only Toronto page earning impressions, and it links to the Toronto pillar
+  in its second paragraph.
+- Still waiting on a recrawl of both pillars. Nothing to change on either
+  until Google has read the December versions.

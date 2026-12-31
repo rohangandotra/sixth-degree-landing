@@ -355,3 +355,13 @@ Found by web search; pages were not opened, so check each one before sending.
 - **Campaign Canada** (campaigncanada.ca) - national marketing trade publication that ran an influencer marketing feature in 2026. No contributor page found, so a cold note to the editor. Different outlet from Strategy (2026-09-17). Hold the story pitch until the first managed campaign wraps; an opinion piece on verifying creators by hand could go sooner.
 
 Checked and not suggested: Metrobi write-for-us (delivery software, not a Canadian audience), Canadian Podcaster magazine (for podcasters), Notable Life "Out of Office" (search results could not confirm it is a separate show from Cast of Creators).
+
+## Suggested 2026-12-31
+
+Found by web search; pages were not opened, so check each one before sending.
+
+- **Canada Post, Ecommerce Insider "Share your story"** (canadapost-postescanada.ca/cpc/en/business/marketing/campaign/ecommerce-hub/ecommerce-insider.page) - Canada Post's magazine for online sellers invites Canadian businesses to submit their story and has profiled small brands. Hold until the first managed campaign has a brand willing to be named; the story is the brand's, with Sixth Degree as how they found creators.
+- **Ecom North** (Toronto DTC and ecommerce community and summit; events on luma.com) - built for Canadian ecommerce founders, who are the brand-side customer. No submission route found. A founder asks the organizers about a short session or a resource share on what a first creator campaign costs.
+- **Toronto Public Library small business programs** (meetup.com/Toronto-Public-Library-Small-Business-Networking-Meetup) - the library runs free seminars and networking for small business owners on topics like marketing. Offer a free, no-pitch session for owners: how to hire a local creator without getting burned.
+
+Checked and not suggested: Ottawa Business Journal guest blog (Ottawa experts only), Yonge + St. Clair BIA writer call (closed August 2026), Big Ideas for Small Business (US, charges $125 a post), Marketing News Canada guest sponsorship (paid placement; the show itself was suggested 2026-11-26), Centre for Social Enterprise directory (social enterprises only).
